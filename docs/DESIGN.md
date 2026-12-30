@@ -7,7 +7,7 @@
 - **Omitted:** No analytics/tracking banners, no external fonts, no marketing clutter, no bespoke theme engine.
 
 ## Theme & Appearance System
-- **Token source:** Shared `OptiLabResearch/web-themes` **v1.0.1** self-hosted in `site/vendor/` (`web-themes-init.js`, `web-themes.min.css`, `web-themes-element.js`).
+- **Token source:** Shared `OptiLabResearch/web-themes` **v1.1.1** self-hosted in `site/vendor/` (`web-themes-init.js`, `web-themes.min.css`, `web-themes-element.js`, plus `web-themes-LICENSE` and `web-themes-THIRD_PARTY_NOTICES.md`).
 - **Namespace:** `mail-policy-filters` (`data-namespace="mail-policy-filters"`).
 - **Defaults:** `data-theme="default"`, `data-mode="system"`, `data-style="modern"`.
 - **Menu:** `<wt-appearance-picker show-label namespace="mail-policy-filters"></wt-appearance-picker>` in the sticky topbar header (popover on desktop, bottom sheet on mobile, full keyboard support).
