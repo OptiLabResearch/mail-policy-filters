@@ -1,6 +1,6 @@
 # Outlook Rules Keyword Lists
 
-Generated from `keywords/policy-keywords.json` (v1.0.0, 2026-12-30).
+Generated from `keywords/policy-keywords.json` (v1.1.0, 2026-12-30).
 
 Outlook's **Subject includes** condition treats multiple entries as `OR`. You can either put all phrases into one rule, or split English and Swedish into two rules for easier maintenance.
 

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Live Site & Subject Tester
+    url: https://optilabresearch.github.io/mail-policy-filters/
+    about: Test a subject line or customize your filters before opening an issue.

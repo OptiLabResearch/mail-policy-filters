@@ -1,5 +1,6 @@
-# mail-policy-filters v1.0.0 (2026-12-30)
+# mail-policy-filters v1.1.0 (2026-12-30)
 # Target: Proton Mail
+# Languages: EN, SV
 # Mode: Move to "Policy Updates" and mark as read (safe starting mode)
 #
 # Important: Always check matches for 1-2 weeks before switching to Trash or Discard.
@@ -85,7 +86,7 @@ if header :comparator "i;unicode-casemap" :contains "Subject" [
   stop;
 }
 
-# Rule 1: High-signal exact phrases (English + Swedish)
+# Rule 1: High-signal exact phrases (EN, SV)
 if header :comparator "i;unicode-casemap" :contains "Subject" [
   "terms of service",
   "terms of use",
@@ -231,7 +232,7 @@ if header :comparator "i;unicode-casemap" :contains "Subject" [
   stop;
 }
 
-# Rule 2: Paired English match (change verb AND legal noun)
+# Rule 2: Paired EN match (change verb AND legal noun)
 if allof (
   header :comparator "i;unicode-casemap" :contains "Subject" [
     "update",
@@ -305,7 +306,7 @@ if allof (
   stop;
 }
 
-# Rule 3: Paired Swedish match (ändringsord AND juridiskt ord)
+# Rule 3: Paired SV match (change verb AND legal noun)
 if allof (
   header :comparator "i;unicode-casemap" :contains "Subject" [
     "uppdaterar",

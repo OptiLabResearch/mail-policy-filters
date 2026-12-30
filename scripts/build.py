@@ -11,8 +11,9 @@ Outputs:
   dist/sieve/generic-archive.sieve
   dist/sieve/generic-trash.sieve
   dist/outlook/outlook-rules.md
-  dist/keywords/en.txt
-  dist/keywords/sv.txt
+  dist/thunderbird/msgFilterRules-archive.dat
+  dist/thunderbird/msgFilterRules-trash.dat
+  dist/keywords/<lang>.txt
   site/data.json
 """
 
@@ -33,6 +34,13 @@ DEFAULT_LABEL = "Policy Updates"
 
 def load_data() -> dict:
     return json.loads(SOURCE.read_text(encoding="utf-8"))
+
+
+def default_languages(data: dict) -> list[str]:
+    langs = data.get("languages")
+    if not langs:
+        return ["en", "sv"]
+    return [code for code, meta in langs.items() if meta.get("default_enabled")]
 
 
 def dedupe_preserve_order(items: list[str]) -> list[str]:
@@ -79,26 +87,22 @@ def build_sieve(
     proton: bool,
     mode: str,
     label: str = DEFAULT_LABEL,
+    langs: list[str] | None = None,
 ) -> str:
-    exact_en = dedupe_preserve_order(data["exact_phrases"]["en"])
-    exact_sv = dedupe_preserve_order(data["exact_phrases"]["sv"])
-    all_exact = dedupe_preserve_order(exact_en + exact_sv)
-
-    en_change = dedupe_preserve_order(data["paired_rules"]["en"]["change_terms"])
-    en_legal = dedupe_preserve_order(data["paired_rules"]["en"]["legal_terms"])
-    sv_change = dedupe_preserve_order(data["paired_rules"]["sv"]["change_terms"])
-    sv_legal = dedupe_preserve_order(data["paired_rules"]["sv"]["legal_terms"])
-
-    excludes = dedupe_preserve_order(
-        data["exclusions"]["subject_exclude"]["en"]
-        + data["exclusions"]["subject_exclude"]["sv"]
-    )
+    selected_langs = langs or default_languages(data)
+    exact_all: list[str] = []
+    excludes_all: list[str] = []
+    for lang in selected_langs:
+        exact_all.extend(data["exact_phrases"].get(lang, []))
+        excludes_all.extend(data["exclusions"]["subject_exclude"].get(lang, []))
+    all_exact = dedupe_preserve_order(exact_all)
+    excludes = dedupe_preserve_order(excludes_all)
 
     if mode == "archive":
-        action = f'fileinto "{label}";\n  addflag "\\\\Seen";' if not proton else f'fileinto "{label}";\n  addflag "\\\\Seen";'
+        action = f'fileinto "{label}";\n  addflag "\\\\Seen";'
         action_note = f'Move to "{label}" and mark as read (safe starting mode)'
     elif mode == "trash":
-        action = 'fileinto "Trash";' if not proton else 'fileinto "trash";'
+        action = 'fileinto "trash";' if proton else 'fileinto "Trash";'
         action_note = "Move to Trash (auto-deleted after ~30 days)"
     elif mode == "discard":
         action = "discard;"
@@ -109,6 +113,7 @@ def build_sieve(
     lines: list[str] = [
         f"# mail-policy-filters v{data['version']} ({data['updated']})",
         f"# Target: {'Proton Mail' if proton else 'Generic Sieve (Fastmail / Dovecot / Roundcube / Stalwart)'}",
+        f"# Languages: {', '.join(l.upper() for l in selected_langs)}",
         f"# Mode: {action_note}",
         "#",
         "# Important: Always check matches for 1-2 weeks before switching to Trash or Discard.",
@@ -135,67 +140,70 @@ def build_sieve(
 
     cmp_clause = ':comparator "i;unicode-casemap" ' if proton else ""
 
-    # Safety exclusion block — never touch security, price increase, invoice, tax, or renewal notices.
     lines += [
         "# Safety exclusions: skip important financial, security, tax, or renewal subjects",
         f'if header {cmp_clause}:contains "Subject" {sieve_string_list(excludes, "  ")} {{',
         "  stop;",
         "}",
         "",
-        "# Rule 1: High-signal exact phrases (English + Swedish)",
+        f"# Rule 1: High-signal exact phrases ({', '.join(l.upper() for l in selected_langs)})",
         f'if header {cmp_clause}:contains "Subject" {sieve_string_list(all_exact, "  ")} {{',
-        f"  {action.replace(chr(10), chr(10))}",
-        "  stop;",
-        "}",
-        "",
-        "# Rule 2: Paired English match (change verb AND legal noun)",
-        "if allof (",
-        f'  header {cmp_clause}:contains "Subject" {sieve_string_list(en_change, "    ")},',
-        f'  header {cmp_clause}:contains "Subject" {sieve_string_list(en_legal, "    ")}',
-        ") {",
-        f"  {action}",
-        "  stop;",
-        "}",
-        "",
-        "# Rule 3: Paired Swedish match (ändringsord AND juridiskt ord)",
-        "if allof (",
-        f'  header {cmp_clause}:contains "Subject" {sieve_string_list(sv_change, "    ")},',
-        f'  header {cmp_clause}:contains "Subject" {sieve_string_list(sv_legal, "    ")}',
-        ") {",
         f"  {action}",
         "  stop;",
         "}",
         "",
     ]
 
+    rule_num = 2
+    for lang in selected_langs:
+        paired = data["paired_rules"].get(lang)
+        if not paired:
+            continue
+        change = dedupe_preserve_order(paired["change_terms"])
+        legal = dedupe_preserve_order(paired["legal_terms"])
+        lines += [
+            f"# Rule {rule_num}: Paired {lang.upper()} match (change verb AND legal noun)",
+            "if allof (",
+            f'  header {cmp_clause}:contains "Subject" {sieve_string_list(change, "    ")},',
+            f'  header {cmp_clause}:contains "Subject" {sieve_string_list(legal, "    ")}',
+            ") {",
+            f"  {action}",
+            "  stop;",
+            "}",
+            "",
+        ]
+        rule_num += 1
+
     return "\n".join(lines)
 
 
-def build_gmail_entries(data: dict) -> list[dict[str, str]]:
-    """Return Gmail filter specs (name, subject, hasTheWord) all under GMAIL_MAX_LEN."""
+def build_gmail_entries(data: dict, langs: list[str] | None = None) -> list[dict[str, str]]:
+    """Return Gmail filter specs (name, subject) all under GMAIL_MAX_LEN."""
+    selected_langs = langs or default_languages(data)
     entries: list[dict[str, str]] = []
 
-    for lang, label in (("en", "EN Exact"), ("sv", "SV Exact")):
-        phrases = dedupe_preserve_order(data["exact_phrases"][lang])
+    for lang in selected_langs:
+        phrases = dedupe_preserve_order(data["exact_phrases"].get(lang, []))
         chunks = chunk_gmail_or_phrases(phrases)
         for idx, chunk in enumerate(chunks, 1):
             suffix = f" ({idx}/{len(chunks)})" if len(chunks) > 1 else ""
             entries.append(
                 {
-                    "name": f"Policy Updates — {label}{suffix}",
+                    "name": f"Policy Updates — {lang.upper()} Exact{suffix}",
                     "subject": chunk,
                 }
             )
 
-    # Compact paired rules for EN & SV (split cleanly if > GMAIL_MAX_LEN)
-    for lang, label in (("en", "EN Paired"), ("sv", "SV Paired")):
-        change = dedupe_preserve_order(data["paired_rules"][lang]["change_terms"])
-        legal = dedupe_preserve_order(data["paired_rules"][lang]["legal_terms"])
-        paired = "{" + " ".join(quote_gmail(t) for t in change) + "} {" + " ".join(quote_gmail(t) for t in legal) + "}"
-        if len(paired) <= GMAIL_MAX_LEN:
-            entries.append({"name": f"Policy Updates — {label}", "subject": paired})
+    for lang in selected_langs:
+        paired = data["paired_rules"].get(lang)
+        if not paired:
+            continue
+        change = dedupe_preserve_order(paired["change_terms"])
+        legal = dedupe_preserve_order(paired["legal_terms"])
+        query = "{" + " ".join(quote_gmail(t) for t in change) + "} {" + " ".join(quote_gmail(t) for t in legal) + "}"
+        if len(query) <= GMAIL_MAX_LEN:
+            entries.append({"name": f"Policy Updates — {lang.upper()} Paired", "subject": query})
         else:
-            # Split legal terms into chunks so every combined query stays < GMAIL_MAX_LEN.
             change_group = "{" + " ".join(quote_gmail(t) for t in change) + "}"
             max_legal_len = GMAIL_MAX_LEN - len(change_group) - 1
             legal_chunks = chunk_gmail_or_phrases(legal, max_len=max(120, max_legal_len))
@@ -203,7 +211,7 @@ def build_gmail_entries(data: dict) -> list[dict[str, str]]:
                 suffix = f" ({idx}/{len(legal_chunks)})" if len(legal_chunks) > 1 else ""
                 entries.append(
                     {
-                        "name": f"Policy Updates — {label}{suffix}",
+                        "name": f"Policy Updates — {lang.upper()} Paired{suffix}",
                         "subject": f"{change_group} {lchunk}",
                     }
                 )
@@ -266,6 +274,49 @@ def build_gmail_xml(data: dict, mode: str, label: str = DEFAULT_LABEL) -> str:
             "",
         ]
     )
+
+
+def build_thunderbird_rules(data: dict, mode: str, label: str = DEFAULT_LABEL, langs: list[str] | None = None) -> str:
+    """Generate Thunderbird msgFilterRules.dat (version 9 plain-text format)."""
+    selected_langs = langs or default_languages(data)
+    exact_all: list[str] = []
+    excludes_all: list[str] = []
+    for lang in selected_langs:
+        exact_all.extend(data["exact_phrases"].get(lang, []))
+        excludes_all.extend(data["exclusions"]["subject_exclude"].get(lang, []))
+    exact = dedupe_preserve_order(exact_all)
+    excludes = dedupe_preserve_order(excludes_all)
+
+    def tb_escape(s: str) -> str:
+        return s.replace('"', "")
+
+    ex_cond = " ".join(f'AND (subject,doesn\'t contain,"{tb_escape(x)}")' for x in excludes)
+    exact_cond = " OR ".join(f'(subject,contains,"{tb_escape(x)}")' for x in exact)
+
+    lines = [
+        'version="9"',
+        'logging="no"',
+        f'name="{label} — Safety Skip"',
+        'enabled="yes"',
+        'type="17"',
+        'action="Stop execution"',
+        "condition=\"" + " OR ".join(f'(subject,contains,"{tb_escape(x)}")' for x in excludes) + "\"",
+        f'name="{label} ({mode.capitalize()})"',
+        'enabled="yes"',
+        'type="17"',
+    ]
+    if mode == "archive":
+        lines += [
+            'action="Move to folder"',
+            f'actionValue="mailbox://nobody@Local%20Folders/{label.replace(" ", "%20")}"',
+            'action="Mark read"',
+        ]
+    else:
+        lines += [
+            'action="Delete"',
+        ]
+    lines.append(f'condition="{exact_cond} {ex_cond}"')
+    return "\n".join(lines) + "\n"
 
 
 def build_gmail_queries_md(data: dict) -> str:
@@ -372,6 +423,9 @@ def build_site_data(data: dict) -> dict:
             "paired_sv_legal": len(dedupe_preserve_order(data["paired_rules"]["sv"]["legal_terms"])),
             "exclusions_en": len(dedupe_preserve_order(data["exclusions"]["subject_exclude"]["en"])),
             "exclusions_sv": len(dedupe_preserve_order(data["exclusions"]["subject_exclude"]["sv"])),
+            "languages": len(data.get("languages", {"en": {}, "sv": {}})),
+            "exact_total": sum(len(dedupe_preserve_order(v)) for v in data["exact_phrases"].values()),
+            "exclusions_total": sum(len(dedupe_preserve_order(v)) for v in data["exclusions"]["subject_exclude"].values()),
         },
         "keywords": data,
         "artifacts": {
@@ -383,6 +437,8 @@ def build_site_data(data: dict) -> dict:
             "proton_discard_sieve": build_sieve(data, proton=True, mode="discard"),
             "generic_archive_sieve": build_sieve(data, proton=False, mode="archive"),
             "generic_trash_sieve": build_sieve(data, proton=False, mode="trash"),
+            "thunderbird_archive_dat": build_thunderbird_rules(data, mode="archive"),
+            "thunderbird_trash_dat": build_thunderbird_rules(data, mode="trash"),
         },
     }
 
@@ -390,7 +446,7 @@ def build_site_data(data: dict) -> dict:
 def main() -> None:
     data = load_data()
 
-    for subdir in ("gmail", "proton", "sieve", "outlook", "keywords"):
+    for subdir in ("gmail", "proton", "sieve", "outlook", "thunderbird", "keywords"):
         (DIST / subdir).mkdir(parents=True, exist_ok=True)
     SITE.mkdir(parents=True, exist_ok=True)
 
@@ -429,11 +485,18 @@ def main() -> None:
         build_outlook_md(data), encoding="utf-8"
     )
 
-    # Plain-text keyword lists
-    en_all = dedupe_preserve_order(data["exact_phrases"]["en"])
-    sv_all = dedupe_preserve_order(data["exact_phrases"]["sv"])
-    (DIST / "keywords" / "en.txt").write_text("\n".join(en_all) + "\n", encoding="utf-8")
-    (DIST / "keywords" / "sv.txt").write_text("\n".join(sv_all) + "\n", encoding="utf-8")
+    # Thunderbird
+    (DIST / "thunderbird" / "msgFilterRules-archive.dat").write_text(
+        build_thunderbird_rules(data, mode="archive"), encoding="utf-8"
+    )
+    (DIST / "thunderbird" / "msgFilterRules-trash.dat").write_text(
+        build_thunderbird_rules(data, mode="trash"), encoding="utf-8"
+    )
+
+    # Plain-text keyword lists for all languages
+    for lang, phrases in data["exact_phrases"].items():
+        cleaned = dedupe_preserve_order(phrases)
+        (DIST / "keywords" / f"{lang}.txt").write_text("\n".join(cleaned) + "\n", encoding="utf-8")
 
     # Static site JSON bundle
     (SITE / "data.json").write_text(
@@ -441,10 +504,12 @@ def main() -> None:
         encoding="utf-8",
     )
 
+    en_count = len(dedupe_preserve_order(data["exact_phrases"]["en"]))
+    sv_count = len(dedupe_preserve_order(data["exact_phrases"]["sv"]))
     print(
         f"Built filters v{data['version']}: "
-        f"{len(en_all)} EN exact, {len(sv_all)} SV exact, "
-        f"{len(build_gmail_entries(data))} Gmail chunks."
+        f"{len(data['exact_phrases'])} languages ({en_count} EN, {sv_count} SV), "
+        f"{len(build_gmail_entries(data))} default Gmail chunks."
     )
 
 

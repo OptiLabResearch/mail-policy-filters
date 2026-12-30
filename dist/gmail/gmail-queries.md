@@ -1,6 +1,6 @@
 # Gmail Copy-Paste Subject Queries
 
-Generated from `keywords/policy-keywords.json` (v1.0.0, 2026-12-30).
+Generated from `keywords/policy-keywords.json` (v1.1.0, 2026-12-30).
 
 Every query below is kept under **580 characters** so it stays safely within Gmail's ~600-character filter reliability limit.
 

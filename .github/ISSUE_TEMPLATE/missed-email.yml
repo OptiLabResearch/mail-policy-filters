@@ -1,0 +1,50 @@
+name: Missed Policy Email
+description: Report a Terms of Service, Privacy Policy, or GDPR email that was not caught.
+title: "[Missed] "
+labels: ["keyword-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy reminder:** Please share **only the redacted subject line** — remove account numbers, order IDs, names, or personal details.
+  - type: input
+    id: subject
+    attributes:
+      label: Redacted subject line
+      placeholder: "e.g. Important update to our Terms of Use"
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - English (EN)
+        - Swedish (SV)
+        - German (DE)
+        - Norwegian (NB)
+        - Danish (DA)
+        - Dutch (NL)
+        - French (FR)
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Email provider
+      options:
+        - Gmail
+        - Proton Mail
+        - Outlook
+        - Fastmail / Generic Sieve
+        - Thunderbird / Apple Mail
+        - Other
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Legal, ToS & Privacy
+        - GDPR & Subprocessors
+        - Marketing "We miss you" & Surveys

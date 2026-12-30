@@ -1,0 +1,47 @@
+name: False Positive (Safety Exclusion)
+description: Report an important email (bank, invoice, security, tax, renewal) that was wrongly caught.
+title: "[False Positive] "
+labels: ["safety-exclusion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy reminder:** Please share **only the redacted subject line** — remove account numbers, balances, names, or links.
+  - type: input
+    id: subject
+    attributes:
+      label: Redacted subject line
+      placeholder: "e.g. Your annual insurance policy renewal is ready"
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - English (EN)
+        - Swedish (SV)
+        - German (DE)
+        - Norwegian (NB)
+        - Danish (DA)
+        - Dutch (NL)
+        - French (FR)
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Email provider
+      options:
+        - Gmail
+        - Proton Mail
+        - Outlook
+        - Fastmail / Generic Sieve
+        - Thunderbird / Apple Mail
+        - Other
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why should this stay in Inbox?
+      placeholder: "e.g. Contains a price increase / renewal / bank alert."

@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "updated": "2026-12-30",
-  "description": "Consolidated English and Swedish email subject keywords for filtering Terms of Service, Privacy Policy, and legal update notifications.",
+  "description": "Single-source-of-truth multilingual email subject keywords (EN, SV, DE, NB, DA, NL, FR) for filtering Terms of Service, Privacy Policy, GDPR, and optional marketing/survey notifications.",
   "exact_phrases": {
     "en": [
       "terms of service",
@@ -144,6 +144,107 @@
       "skiljeförfarande",
       "underbiträden",
       "underbiträdeslista"
+    ],
+    "de": [
+      "datenschutzerklärung",
+      "datenschutzrichtlinie",
+      "datenschutzhinweise",
+      "allgemeine geschäftsbedingungen",
+      "nutzungsbedingungen",
+      "geschäftsbedingungen",
+      "agb-änderung",
+      "agb änderung",
+      "aktualisierte agb",
+      "neue agb",
+      "änderung unserer agb",
+      "änderungen an unseren agb",
+      "aktualisierung unserer agb",
+      "aktualisierte datenschutzerklärung",
+      "neue datenschutzerklärung",
+      "änderung unserer datenschutzerklärung",
+      "cookie-richtlinie",
+      "cookie richtlinie",
+      "dsgvo-update",
+      "informationen zur dsgvo",
+      "auftragsverarbeitung",
+      "unterauftragsverarbeiter",
+      "rechtlicher hinweis",
+      "aktualisierte nutzungsbedingungen"
+    ],
+    "nb": [
+      "personvernerklæring",
+      "personvernpolicy",
+      "brukervilkår",
+      "tjenestevilkår",
+      "generelle vilkår",
+      "vilkårsendring",
+      "vilkårsendringer",
+      "oppdaterte vilkår",
+      "endringer i våre vilkår",
+      "endringer i vilkårene",
+      "oppdatert personvernerklæring",
+      "ny personvernerklæring",
+      "informasjonskapselpolicy",
+      "cookiepolicy",
+      "gdpr-oppdatering",
+      "databehandleravtale",
+      "underdatabehandler",
+      "juridisk varsel"
+    ],
+    "da": [
+      "privatlivspolitik",
+      "persondatapolitik",
+      "brugervilkår",
+      "handelsbetingelser",
+      "generelle vilkår",
+      "vilkårsændring",
+      "vilkårsændringer",
+      "opdaterede vilkår",
+      "ændringer i vores vilkår",
+      "opdateret privatlivspolitik",
+      "ny privatlivspolitik",
+      "cookiepolitik",
+      "gdpr-opdatering",
+      "databehandleraftale",
+      "underdatabehandler",
+      "juridisk meddelelse"
+    ],
+    "nl": [
+      "privacybeleid",
+      "privacyverklaring",
+      "gebruiksvoorwaarden",
+      "algemene voorwaarden",
+      "wijziging van onze voorwaarden",
+      "wijzigingen in onze voorwaarden",
+      "bijgewerkte voorwaarden",
+      "nieuwe voorwaarden",
+      "bijgewerkt privacybeleid",
+      "nieuw privacybeleid",
+      "cookiebeleid",
+      "avg-update",
+      "verwerkersovereenkomst",
+      "subverwerker",
+      "juridische kennisgeving"
+    ],
+    "fr": [
+      "politique de confidentialité",
+      "conditions d'utilisation",
+      "conditions générales",
+      "conditions générales d’utilisation",
+      "cgu",
+      "cgv",
+      "mise à jour de nos conditions",
+      "modification de nos conditions",
+      "changements à nos conditions",
+      "nouvelles conditions",
+      "mise à jour de notre politique de confidentialité",
+      "politique relative aux cookies",
+      "politique de cookies",
+      "mise à jour rgpd",
+      "sous-traitant",
+      "traitement des données",
+      "mentions légales",
+      "avis juridique"
     ]
   },
   "paired_rules": {
@@ -261,6 +362,114 @@
         "kundavtal",
         "medlemsavtal"
       ]
+    },
+    "de": {
+      "change_terms": [
+        "aktualisiert",
+        "aktualisierung",
+        "änderung",
+        "änderungen",
+        "neu",
+        "neue",
+        "neuen",
+        "angepasst",
+        "überarbeitet"
+      ],
+      "legal_terms": [
+        "agb",
+        "nutzungsbedingungen",
+        "geschäftsbedingungen",
+        "datenschutzerklärung",
+        "datenschutzrichtlinie",
+        "cookie-richtlinie",
+        "dsgvo",
+        "richtlinie"
+      ]
+    },
+    "nb": {
+      "change_terms": [
+        "oppdatert",
+        "oppdatering",
+        "oppdaterer",
+        "endring",
+        "endringer",
+        "ny",
+        "nye",
+        "revidert"
+      ],
+      "legal_terms": [
+        "vilkår",
+        "brukervilkår",
+        "tjenestevilkår",
+        "personvernerklæring",
+        "personvernpolicy",
+        "cookiepolicy",
+        "gdpr"
+      ]
+    },
+    "da": {
+      "change_terms": [
+        "opdateret",
+        "opdatering",
+        "opdaterer",
+        "ændring",
+        "ændringer",
+        "ny",
+        "nye",
+        "revideret"
+      ],
+      "legal_terms": [
+        "vilkår",
+        "betingelser",
+        "handelsbetingelser",
+        "privatlivspolitik",
+        "persondatapolitik",
+        "cookiepolitik",
+        "gdpr"
+      ]
+    },
+    "nl": {
+      "change_terms": [
+        "bijgewerkt",
+        "update",
+        "wijziging",
+        "wijzigingen",
+        "nieuw",
+        "nieuwe",
+        "aangepast",
+        "herzien"
+      ],
+      "legal_terms": [
+        "voorwaarden",
+        "algemene voorwaarden",
+        "gebruiksvoorwaarden",
+        "privacybeleid",
+        "privacyverklaring",
+        "cookiebeleid",
+        "avg"
+      ]
+    },
+    "fr": {
+      "change_terms": [
+        "mise à jour",
+        "modifié",
+        "modification",
+        "modifications",
+        "changement",
+        "changements",
+        "nouveau",
+        "nouvelles",
+        "révisé"
+      ],
+      "legal_terms": [
+        "conditions",
+        "conditions d'utilisation",
+        "conditions générales",
+        "confidentialité",
+        "politique",
+        "cookies",
+        "rgpd"
+      ]
     }
   },
   "exclusions": {
@@ -334,6 +543,74 @@
         "anställning",
         "avtal signerat",
         "bankid"
+      ],
+      "de": [
+        "passwort",
+        "sicherheitshinweis",
+        "sicherheitswarnung",
+        "verifizierungscode",
+        "anmeldeversuch",
+        "preiserhöhung",
+        "rechnung",
+        "quittung",
+        "verlängerung",
+        "versicherung",
+        "steuer",
+        "finanzamt",
+        "zwei-faktor"
+      ],
+      "nb": [
+        "passord",
+        "sikkerhetsvarsel",
+        "bekreftelseskode",
+        "påloggingsforsøk",
+        "prisøkning",
+        "faktura",
+        "kvittering",
+        "fornyelse",
+        "forsikring",
+        "skatt",
+        "skatteetaten",
+        "bankid"
+      ],
+      "da": [
+        "adgangskode",
+        "sikkerhedsadvarsel",
+        "bekræftelseskode",
+        "loginforsøg",
+        "prisstigning",
+        "faktura",
+        "kvittering",
+        "fornyelse",
+        "forsikring",
+        "skat",
+        "mitid"
+      ],
+      "nl": [
+        "wachtwoord",
+        "beveiligingswaarschuwing",
+        "verificatiecode",
+        "inlogpoging",
+        "prijsverhoging",
+        "factuur",
+        "kwitantie",
+        "verlenging",
+        "verzekering",
+        "belasting",
+        "digid"
+      ],
+      "fr": [
+        "mot de passe",
+        "alerte de sécurité",
+        "code de vérification",
+        "tentative de connexion",
+        "hausse de prix",
+        "augmentation de tarif",
+        "facture",
+        "reçu",
+        "renouvellement",
+        "assurance",
+        "impôt"
       ]
     },
     "sender_exclude_examples": [
@@ -416,5 +693,158 @@
       "url": "https://github.com/raineorshine/sieve-builder",
       "notes": "Highlighted the ~600-character Gmail filter query reliability limit."
     }
-  ]
+  ],
+  "languages": {
+    "en": {
+      "name": "English",
+      "short": "EN",
+      "default_enabled": true,
+      "starter": false
+    },
+    "sv": {
+      "name": "Svenska",
+      "short": "SV",
+      "default_enabled": true,
+      "starter": false
+    },
+    "de": {
+      "name": "Deutsch",
+      "short": "DE",
+      "default_enabled": false,
+      "starter": true
+    },
+    "nb": {
+      "name": "Norsk",
+      "short": "NB",
+      "default_enabled": false,
+      "starter": true
+    },
+    "da": {
+      "name": "Dansk",
+      "short": "DA",
+      "default_enabled": false,
+      "starter": true
+    },
+    "nl": {
+      "name": "Nederlands",
+      "short": "NL",
+      "default_enabled": false,
+      "starter": true
+    },
+    "fr": {
+      "name": "Français",
+      "short": "FR",
+      "default_enabled": false,
+      "starter": true
+    }
+  },
+  "category_packs": {
+    "legal": {
+      "name": "Legal, ToS & Privacy",
+      "description": "Terms of Service, Privacy Policy, Cookie Policy, and legal agreement updates.",
+      "default_enabled": true
+    },
+    "gdpr": {
+      "name": "GDPR & Subprocessors",
+      "description": "Data processing addenda, subprocessors, GDPR/CCPA, and DSA transparency notices.",
+      "default_enabled": true,
+      "match_terms": [
+        "gdpr",
+        "ccpa",
+        "data processing",
+        "subprocessor",
+        "sub-processor",
+        "dsa transparency",
+        "digital services act",
+        "personuppgiftsbiträdesavtal",
+        "underbiträden",
+        "underbiträdeslista",
+        "behandling av personuppgifter",
+        "personuppgiftsbehandling",
+        "auftragsverarbeitung",
+        "unterauftragsverarbeiter",
+        "dsgvo",
+        "databehandleravtale",
+        "underdatabehandler",
+        "verwerkersovereenkomst",
+        "subverwerker",
+        "avg",
+        "rgpd",
+        "sous-traitant",
+        "traitement des données"
+      ]
+    },
+    "marketing": {
+      "name": "Marketing \"We miss you\" & Surveys",
+      "description": "Optional noisy re-engagement emails, NPS surveys, and feedback requests (OFF by default).",
+      "default_enabled": false,
+      "phrases": {
+        "en": [
+          "we miss you",
+          "it has been a while",
+          "it's been a while",
+          "long time no see",
+          "quick survey",
+          "take our survey",
+          "share your feedback",
+          "tell us what you think",
+          "how did we do",
+          "rate your experience",
+          "we value your feedback",
+          "still interested",
+          "come back and see",
+          "complete your profile"
+        ],
+        "sv": [
+          "vi saknar dig",
+          "det var ett tag sedan",
+          "kort enkät",
+          "svara på vår enkät",
+          "dela din feedback",
+          "vad tycker du",
+          "hur gick det",
+          "betygsätt din upplevelse",
+          "vi värdesätter din åsikt",
+          "fortfarande intresserad",
+          "kom tillbaka"
+        ],
+        "de": [
+          "wir vermissen dich",
+          "wir vermissen sie",
+          "kurze umfrage",
+          "ihre meinung ist uns wichtig",
+          "wie waren wir",
+          "feedback geben"
+        ],
+        "nb": [
+          "vi savner deg",
+          "kort undersøkelse",
+          "del din tilbakemelding",
+          "hva synes du",
+          "fortsatt interessert"
+        ],
+        "da": [
+          "vi savner dig",
+          "kort spørgeskema",
+          "del din feedback",
+          "hvad synes du",
+          "stadig interesseret"
+        ],
+        "nl": [
+          "we missen je",
+          "korte enquête",
+          "deel je feedback",
+          "wat vind je ervan",
+          "nog steeds geïnteresseerd"
+        ],
+        "fr": [
+          "vous nous manquez",
+          "courte enquête",
+          "partagez votre avis",
+          "donnez votre avis",
+          "votre avis compte"
+        ]
+      }
+    }
+  }
 }
