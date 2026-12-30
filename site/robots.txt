@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://optilabresearch.github.io/mail-policy-filters/sitemap.xml
