@@ -62,6 +62,7 @@ function renderProvider() {
   const panel = document.getElementById("provider-panel");
   const art = state.data.artifacts;
   const mode = state.mode;
+  panel.setAttribute("aria-labelledby", `tab-${state.provider}`);
 
   if (state.provider === "gmail") {
     const xml = mode === "archive" ? art.gmail_archive_xml : art.gmail_trash_xml;
@@ -131,6 +132,8 @@ function renderProvider() {
   if (state.provider === "outlook") {
     const en = state.data.keywords.exact_phrases.en;
     const sv = state.data.keywords.exact_phrases.sv;
+    const exEn = state.data.keywords.exclusions.subject_exclude.en;
+    const exSv = state.data.keywords.exclusions.subject_exclude.sv;
     const actionText = mode === "archive"
       ? "<strong>Move to</strong> → <code>Policy Updates</code> + <strong>Mark as read</strong>"
       : "<strong>Delete</strong>";
@@ -138,12 +141,13 @@ function renderProvider() {
       <p class="muted small">
         In Outlook.com / New Outlook: <strong>Settings → Mail → Rules → + Add new rule</strong>.
         Condition: <strong>Subject includes</strong> (multiple entries behave as OR).
-        Action: ${actionText}.
+        Action: ${actionText}. Add the safety exclusions under <strong>Add an exception</strong>.
       </p>
       <div class="btn-row">
         <button class="btn" id="copy-ol-en" type="button">Copy EN list (${en.length})</button>
         <button class="btn btn-secondary" id="copy-ol-sv" type="button">Copy SV list (${sv.length})</button>
         <button class="btn btn-secondary" id="copy-ol-all" type="button">Copy Combined (${en.length + sv.length})</button>
+        <button class="btn btn-secondary" id="copy-ol-ex" type="button">Copy Exclusions (${exEn.length + exSv.length})</button>
       </div>
       <h3>English phrases</h3>
       <div class="chips">${en.map(t => `<span class="chip">${escapeHtml(t)}</span>`).join("")}</div>
@@ -153,6 +157,7 @@ function renderProvider() {
     panel.querySelector("#copy-ol-en").onclick = () => copyText(en.join("\n"), "Copied EN phrases");
     panel.querySelector("#copy-ol-sv").onclick = () => copyText(sv.join("\n"), "Copied SV phrases");
     panel.querySelector("#copy-ol-all").onclick = () => copyText([...en, ...sv].join("\n"), "Copied EN + SV phrases");
+    panel.querySelector("#copy-ol-ex").onclick = () => copyText([...exEn, ...exSv].join("\n"), "Copied safety exclusions");
   }
 }
 
@@ -165,6 +170,7 @@ function filterTerms(list) {
 function renderKeywords() {
   const panel = document.getElementById("keyword-panel");
   const kw = state.data.keywords;
+  panel.setAttribute("aria-labelledby", `kw-tab-${state.kwTab}`);
 
   if (state.kwTab === "exact_en" || state.kwTab === "exact_sv") {
     const lang = state.kwTab === "exact_en" ? "en" : "sv";
@@ -210,44 +216,56 @@ function renderKeywords() {
   `;
 }
 
-function initTheme() {
-  const saved = localStorage.getItem("mpf-theme");
-  if (saved) document.documentElement.dataset.theme = saved;
-  document.getElementById("theme-toggle").onclick = () => {
-    const cur = document.documentElement.dataset.theme;
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const next = cur ? (cur === "dark" ? "light" : "dark") : (prefersDark ? "light" : "dark");
-    document.documentElement.dataset.theme = next;
-    localStorage.setItem("mpf-theme", next);
+function wireTablist(selector, onSelect) {
+  const tabs = Array.from(document.querySelectorAll(selector));
+  const activate = (target, focus = false) => {
+    tabs.forEach(t => {
+      const selected = t === target;
+      t.classList.toggle("active", selected);
+      t.setAttribute("aria-selected", String(selected));
+      t.setAttribute("tabindex", selected ? "0" : "-1");
+    });
+    if (focus) target.focus();
+    onSelect(target);
   };
+
+  tabs.forEach((tab, idx) => {
+    tab.onclick = () => activate(tab);
+    tab.onkeydown = e => {
+      let nextIdx = -1;
+      if (e.key === "ArrowRight") nextIdx = (idx + 1) % tabs.length;
+      else if (e.key === "ArrowLeft") nextIdx = (idx - 1 + tabs.length) % tabs.length;
+      else if (e.key === "Home") nextIdx = 0;
+      else if (e.key === "End") nextIdx = tabs.length - 1;
+      if (nextIdx >= 0) {
+        e.preventDefault();
+        activate(tabs[nextIdx], true);
+      }
+    };
+  });
 }
 
 function wireEvents() {
   document.querySelectorAll(".seg-btn").forEach(btn => {
     btn.onclick = () => {
-      document.querySelectorAll(".seg-btn").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
+      document.querySelectorAll(".seg-btn").forEach(b => {
+        const active = b === btn;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-pressed", String(active));
+      });
       state.mode = btn.dataset.mode;
       renderProvider();
     };
   });
 
-  document.querySelectorAll(".tab").forEach(btn => {
-    btn.onclick = () => {
-      document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      state.provider = btn.dataset.provider;
-      renderProvider();
-    };
+  wireTablist(".tab", btn => {
+    state.provider = btn.dataset.provider;
+    renderProvider();
   });
 
-  document.querySelectorAll(".kw-tab").forEach(btn => {
-    btn.onclick = () => {
-      document.querySelectorAll(".kw-tab").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      state.kwTab = btn.dataset.kw;
-      renderKeywords();
-    };
+  wireTablist(".kw-tab", btn => {
+    state.kwTab = btn.dataset.kw;
+    renderKeywords();
   });
 
   document.getElementById("keyword-search").oninput = e => {
@@ -257,9 +275,9 @@ function wireEvents() {
 }
 
 async function boot() {
-  initTheme();
   wireEvents();
   const res = await fetch("data.json");
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
   state.data = await res.json();
   document.getElementById("version-meta").textContent = `v${state.data.version} · updated ${state.data.updated}`;
   renderStats();

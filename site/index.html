@@ -1,13 +1,27 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="default" data-mode="system" data-style="modern">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>mail-policy-filters — English &amp; Swedish ToS / Policy Email Filters</title>
-  <meta name="description" content="Single-source-of-truth English & Swedish email filters for Gmail, Outlook, Proton Mail, and Sieve — plus a practical guide to bulk unsubscribing.">
+  <meta name="description" content="Single-source-of-truth English &amp; Swedish email filters for Gmail, Outlook, Proton Mail, and Sieve — plus a practical guide to bulk unsubscribing.">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="canonical" href="https://optilabresearch.github.io/mail-policy-filters/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M6 10h20v12H6z' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='m6 10 10 7 10-7' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="mail-policy-filters — EN/SV ToS &amp; Policy Email Filters">
+  <meta property="og:description" content="Copy or download ready-to-import Gmail, Outlook, Proton Mail, and Sieve filters with built-in safety exclusions for invoices, renewals, tax, and security alerts.">
+  <meta property="og:url" content="https://optilabresearch.github.io/mail-policy-filters/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="mail-policy-filters — EN/SV ToS &amp; Policy Email Filters">
+  <meta name="twitter:description" content="Single-source-of-truth English &amp; Swedish email filters for Gmail, Outlook, Proton Mail, and Sieve.">
+  <script src="vendor/web-themes-init.js" data-namespace="mail-policy-filters"></script>
+  <link rel="stylesheet" href="vendor/web-themes.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
   <header class="topbar">
     <div class="container topbar-inner">
       <div class="brand">
@@ -22,12 +36,12 @@
         <a href="#keywords">Keywords</a>
         <a href="#unsubscribe">Unsubscribing</a>
         <a href="https://github.com/OptiLabResearch/mail-policy-filters" target="_blank" rel="noreferrer">GitHub</a>
-        <button id="theme-toggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">Theme</button>
+        <wt-appearance-picker show-label namespace="mail-policy-filters"></wt-appearance-picker>
       </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main id="main-content" class="container">
     <section class="hero">
       <p class="eyebrow">English + Swedish · Gmail · Outlook · Proton Mail · Sieve</p>
       <h1>Silence Terms of Service &amp; Privacy Policy emails — safely.</h1>
@@ -35,54 +49,54 @@
         Copy or download ready-to-import server-side filters built from a single curated keyword dictionary,
         with built-in safety exclusions for security alerts, invoices, renewals, tax notices, and price increases.
       </p>
-      <div class="callout">
+      <div class="callout" role="note">
         <strong>Start safe:</strong> Use <strong>Archive</strong> (<code>Policy Updates</code> label + mark as read)
         for 1–2 weeks before switching to <strong>Trash</strong>. Never start with permanent discard.
       </div>
-      <div class="stats" id="stats-grid"></div>
+      <div class="stats" id="stats-grid" aria-label="Filter dictionary summary"></div>
     </section>
 
-    <section id="filters" class="card">
+    <section id="filters" class="card" aria-labelledby="filters-heading">
       <div class="section-head">
         <div>
-          <h2>Ready-to-Use Filters</h2>
+          <h2 id="filters-heading">Ready-to-Use Filters</h2>
           <p class="muted">Pick your email provider and action mode to copy or download.</p>
         </div>
         <div class="segmented" role="group" aria-label="Filter action mode">
-          <button class="seg-btn active" data-mode="archive" type="button">Archive (Safe)</button>
-          <button class="seg-btn" data-mode="trash" type="button">Trash</button>
+          <button class="seg-btn active" data-mode="archive" type="button" aria-pressed="true">Archive (Safe)</button>
+          <button class="seg-btn" data-mode="trash" type="button" aria-pressed="false">Trash</button>
         </div>
       </div>
 
       <div class="tabs" role="tablist" aria-label="Email providers">
-        <button class="tab active" data-provider="gmail" role="tab" type="button">Gmail</button>
-        <button class="tab" data-provider="proton" role="tab" type="button">Proton Mail</button>
-        <button class="tab" data-provider="outlook" role="tab" type="button">Outlook</button>
-        <button class="tab" data-provider="sieve" role="tab" type="button">Generic Sieve</button>
+        <button id="tab-gmail" class="tab active" data-provider="gmail" role="tab" type="button" aria-selected="true" aria-controls="provider-panel" tabindex="0">Gmail</button>
+        <button id="tab-proton" class="tab" data-provider="proton" role="tab" type="button" aria-selected="false" aria-controls="provider-panel" tabindex="-1">Proton Mail</button>
+        <button id="tab-outlook" class="tab" data-provider="outlook" role="tab" type="button" aria-selected="false" aria-controls="provider-panel" tabindex="-1">Outlook</button>
+        <button id="tab-sieve" class="tab" data-provider="sieve" role="tab" type="button" aria-selected="false" aria-controls="provider-panel" tabindex="-1">Generic Sieve</button>
       </div>
 
-      <div id="provider-panel" class="provider-panel"></div>
+      <div id="provider-panel" class="provider-panel" role="tabpanel" aria-labelledby="tab-gmail"></div>
     </section>
 
-    <section id="keywords" class="card">
+    <section id="keywords" class="card" aria-labelledby="keywords-heading">
       <div class="section-head">
         <div>
-          <h2>Keyword &amp; Exclusion Dictionary</h2>
+          <h2 id="keywords-heading">Keyword &amp; Exclusion Dictionary</h2>
           <p class="muted">Search every English and Swedish phrase, paired rule, and safety exclusion.</p>
         </div>
         <input id="keyword-search" class="search-input" type="search" placeholder="Search phrases (e.g. integritet, cookie, invoice)…" aria-label="Search keywords">
       </div>
       <div class="tabs" role="tablist" aria-label="Keyword categories">
-        <button class="kw-tab active" data-kw="exact_en" type="button">EN Exact</button>
-        <button class="kw-tab" data-kw="exact_sv" type="button">SV Exact</button>
-        <button class="kw-tab" data-kw="paired" type="button">Paired Rules</button>
-        <button class="kw-tab" data-kw="exclusions" type="button">Safety Exclusions</button>
+        <button id="kw-tab-exact_en" class="kw-tab active" data-kw="exact_en" role="tab" type="button" aria-selected="true" aria-controls="keyword-panel" tabindex="0">EN Exact</button>
+        <button id="kw-tab-exact_sv" class="kw-tab" data-kw="exact_sv" role="tab" type="button" aria-selected="false" aria-controls="keyword-panel" tabindex="-1">SV Exact</button>
+        <button id="kw-tab-paired" class="kw-tab" data-kw="paired" role="tab" type="button" aria-selected="false" aria-controls="keyword-panel" tabindex="-1">Paired Rules</button>
+        <button id="kw-tab-exclusions" class="kw-tab" data-kw="exclusions" role="tab" type="button" aria-selected="false" aria-controls="keyword-panel" tabindex="-1">Safety Exclusions</button>
       </div>
-      <div id="keyword-panel"></div>
+      <div id="keyword-panel" role="tabpanel" aria-labelledby="kw-tab-exact_en"></div>
     </section>
 
-    <section id="unsubscribe" class="card">
-      <h2>Bulk Unsubscribing (ChatGPT &amp; Gemini Summary)</h2>
+    <section id="unsubscribe" class="card" aria-labelledby="unsubscribe-heading">
+      <h2 id="unsubscribe-heading">Bulk Unsubscribing (ChatGPT &amp; Gemini Summary)</h2>
       <p class="muted">
         You don't need a Chrome extension or paid app to start. Use each provider's native subscription manager first — free, private, zero third-party mailbox access.
       </p>
@@ -119,10 +133,11 @@
   </main>
 
   <footer class="footer container muted small">
-    <span>MIT Licensed · Generated from <code>keywords/policy-keywords.json</code></span>
+    <span>MIT Licensed · Generated from <code>keywords/policy-keywords.json</code> · Appearance via <code>web-themes</code></span>
     <span id="toast" class="toast" role="status" aria-live="polite"></span>
   </footer>
 
+  <script type="module" src="vendor/web-themes-element.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
