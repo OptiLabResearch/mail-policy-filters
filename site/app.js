@@ -80,8 +80,13 @@ function renderProvider() {
 
     panel.innerHTML = `
       <p class="muted small">
-        Import the XML under <strong>Settings → See all settings → Filters and Blocked Addresses → Import filters</strong>,
-        or copy each query into Gmail's <strong>Subject</strong> search field.
+        Import the XML under <strong>Settings → See all settings → Filters and Blocked Addresses → Import filters</strong>
+        (adds all filters at once), or copy each query into Gmail's <strong>Subject</strong> search field.
+      </p>
+      <p class="muted small">
+        <strong>Why are there multiple parts like (1/3), (2/3), (3/3)?</strong>
+        They are <strong>not</strong> sequential stages — they are parallel parts of the same filter that all run at the same time.
+        Gmail filter queries can silently stop matching past ~600 characters, so the full English and Swedish lists are automatically split into chunks under 580 characters.
       </p>
       <div class="btn-row">
         <button class="btn" id="dl-gmail-xml" type="button">Download ${filename}</button>
