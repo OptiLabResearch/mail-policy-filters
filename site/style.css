@@ -58,8 +58,7 @@ code {
   position: sticky;
   top: 0;
   z-index: var(--wt-z-sticky, 20);
-  background: color-mix(in srgb, var(--wt-surface) 92%, transparent);
-  backdrop-filter: blur(8px);
+  background: var(--wt-surface);
   border-bottom: 1px solid var(--wt-border);
 }
 

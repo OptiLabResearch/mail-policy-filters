@@ -795,7 +795,7 @@ async function boot() {
   const res = await fetch("data.json");
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   state.data = await res.json();
-  document.getElementById("version-meta").textContent = `v${state.data.version} · updated ${state.data.updated}`;
+  document.getElementById("version-meta").textContent = `v${state.data.version}`;
   renderAll();
 }
 
