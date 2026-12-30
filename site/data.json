@@ -1,0 +1,486 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-30",
+  "description": "Consolidated English and Swedish email subject keywords for filtering Terms of Service, Privacy Policy, and legal update notifications.",
+  "counts": {
+    "exact_en": 77,
+    "exact_sv": 61,
+    "paired_en_change": 28,
+    "paired_en_legal": 34,
+    "paired_sv_change": 20,
+    "paired_sv_legal": 21,
+    "exclusions_en": 35,
+    "exclusions_sv": 31
+  },
+  "keywords": {
+    "version": "1.0.0",
+    "updated": "2026-12-30",
+    "description": "Consolidated English and Swedish email subject keywords for filtering Terms of Service, Privacy Policy, and legal update notifications.",
+    "exact_phrases": {
+      "en": [
+        "terms of service",
+        "terms of use",
+        "terms and conditions",
+        "terms & conditions",
+        "t&cs",
+        "t and cs",
+        "tos update",
+        "privacy policy",
+        "privacy notice",
+        "privacy statement",
+        "privacy update",
+        "privacy updates",
+        "user agreement",
+        "subscriber agreement",
+        "customer agreement",
+        "account agreement",
+        "legal agreement",
+        "legal terms",
+        "legal notice",
+        "service terms",
+        "master service agreement",
+        "master services agreement",
+        "acceptable use policy",
+        "end user license agreement",
+        "license agreement",
+        "data processing addendum",
+        "data processing agreement",
+        "data processing",
+        "cookie policy",
+        "cookie notice",
+        "updated our terms",
+        "updated our privacy",
+        "updated our policy",
+        "updated our policies",
+        "we've updated our terms",
+        "we've updated our privacy",
+        "we have updated our terms",
+        "we have updated our privacy",
+        "updates to our terms",
+        "updates to our privacy",
+        "updates to our policy",
+        "updates to our policies",
+        "changes to our terms",
+        "changes to our privacy",
+        "changes to our policy",
+        "changes to our policies",
+        "changes to the terms",
+        "changes to the privacy",
+        "policy update",
+        "policy updates",
+        "terms update",
+        "terms updates",
+        "notice of changes",
+        "upcoming changes to our terms",
+        "upcoming changes to our privacy",
+        "upcoming changes to our policy",
+        "gdpr update",
+        "ccpa notice",
+        "arbitration",
+        "arbitration agreement",
+        "dispute resolution",
+        "binding arbitration",
+        "community guidelines update",
+        "platform terms",
+        "developer terms",
+        "api terms",
+        "merchant terms",
+        "seller terms",
+        "buyer terms",
+        "subprocessor",
+        "sub-processor",
+        "list of subprocessors",
+        "california privacy notice",
+        "eu privacy notice",
+        "dsa transparency",
+        "digital services act",
+        "billing terms"
+      ],
+      "sv": [
+        "integritetspolicy",
+        "dataskyddspolicy",
+        "personuppgiftspolicy",
+        "sekretesspolicy",
+        "integritetsmeddelande",
+        "integritetsinformation",
+        "dataskyddsmeddelande",
+        "behandling av personuppgifter",
+        "personuppgiftsbehandling",
+        "personuppgiftsbiträdesavtal",
+        "användarvillkor",
+        "allmänna villkor",
+        "medlemsvillkor",
+        "kundvillkor",
+        "tjänstevillkor",
+        "köpvillkor",
+        "abonnemangsvillkor",
+        "betalningsvillkor",
+        "användaravtal",
+        "medlemsavtal",
+        "kundavtal",
+        "uppdaterade villkor",
+        "ändrade villkor",
+        "nya villkor",
+        "villkorsändring",
+        "villkorsändringar",
+        "ändringar i våra villkor",
+        "ändringar i villkoren",
+        "ändringar av våra villkor",
+        "ändringar av villkoren",
+        "uppdatering av villkor",
+        "uppdatering av våra villkor",
+        "uppdaterade användarvillkor",
+        "uppdaterade allmänna villkor",
+        "uppdaterad integritetspolicy",
+        "ny integritetspolicy",
+        "ändringar i vår integritetspolicy",
+        "uppdatering av integritetspolicy",
+        "uppdaterad dataskyddspolicy",
+        "ny dataskyddspolicy",
+        "uppdaterad personuppgiftspolicy",
+        "uppdaterad sekretesspolicy",
+        "uppdaterade policys",
+        "uppdaterad policy",
+        "ändringar i vår policy",
+        "cookiepolicy",
+        "kakpolicy",
+        "cookie-policy",
+        "gdpr-uppdatering",
+        "information om gdpr",
+        "nya användarvillkor",
+        "nya allmänna villkor",
+        "justering av villkor",
+        "reviderade villkor",
+        "reviderad integritetspolicy",
+        "rättsligt meddelande",
+        "juridiskt meddelande",
+        "tvistlösning",
+        "skiljeförfarande",
+        "underbiträden",
+        "underbiträdeslista"
+      ]
+    },
+    "paired_rules": {
+      "en": {
+        "change_terms": [
+          "update",
+          "updates",
+          "updated",
+          "updating",
+          "change",
+          "changes",
+          "changed",
+          "changing",
+          "amend",
+          "amended",
+          "amendment",
+          "amending",
+          "modify",
+          "modified",
+          "modification",
+          "modifications",
+          "revise",
+          "revised",
+          "revision",
+          "revisions",
+          "we've updated",
+          "we have updated",
+          "effective as of",
+          "notice of changes",
+          "review",
+          "new",
+          "upcoming",
+          "important"
+        ],
+        "legal_terms": [
+          "terms",
+          "terms of service",
+          "terms of use",
+          "terms & conditions",
+          "terms and conditions",
+          "t&cs",
+          "t and cs",
+          "tos",
+          "user agreement",
+          "subscriber agreement",
+          "customer agreement",
+          "account agreement",
+          "legal agreement",
+          "service terms",
+          "master service agreement",
+          "msa",
+          "acceptable use policy",
+          "aup",
+          "privacy",
+          "privacy policy",
+          "privacy notice",
+          "privacy statement",
+          "cookie policy",
+          "data processing",
+          "data processing addendum",
+          "dpa",
+          "eula",
+          "license agreement",
+          "policy",
+          "policies",
+          "agreements",
+          "legal notice",
+          "legal",
+          "billing terms"
+        ]
+      },
+      "sv": {
+        "change_terms": [
+          "uppdaterar",
+          "uppdaterad",
+          "uppdaterade",
+          "uppdatering",
+          "uppdateringar",
+          "ändrar",
+          "ändrad",
+          "ändrade",
+          "ändring",
+          "ändringar",
+          "ny",
+          "nya",
+          "nytt",
+          "reviderad",
+          "reviderade",
+          "justering",
+          "justerade",
+          "träder i kraft",
+          "börjar gälla",
+          "viktig information"
+        ],
+        "legal_terms": [
+          "villkor",
+          "användarvillkor",
+          "allmänna villkor",
+          "medlemsvillkor",
+          "kundvillkor",
+          "tjänstevillkor",
+          "köpvillkor",
+          "abonnemangsvillkor",
+          "integritetspolicy",
+          "dataskyddspolicy",
+          "personuppgiftspolicy",
+          "sekretesspolicy",
+          "personuppgifter",
+          "dataskydd",
+          "cookiepolicy",
+          "kakpolicy",
+          "policy",
+          "policys",
+          "användaravtal",
+          "kundavtal",
+          "medlemsavtal"
+        ]
+      }
+    },
+    "exclusions": {
+      "subject_exclude": {
+        "en": [
+          "password",
+          "reset your password",
+          "verification code",
+          "verify your",
+          "one-time",
+          "two-factor",
+          "2fa",
+          "security alert",
+          "sign-in attempt",
+          "login attempt",
+          "suspicious activity",
+          "unauthorized",
+          "fraud",
+          "price increase",
+          "new price",
+          "price change",
+          "subscription price",
+          "billing change",
+          "fee increase",
+          "rate change",
+          "invoice",
+          "receipt",
+          "payment failed",
+          "payment declined",
+          "overdue",
+          "renew",
+          "renewal",
+          "auto-renew",
+          "insurance",
+          "tax",
+          "mortgage",
+          "salary",
+          "employment",
+          "contract signed",
+          "docusign"
+        ],
+        "sv": [
+          "lösenord",
+          "återställ lösenord",
+          "verifieringskod",
+          "bekräftelsekod",
+          "tvåfaktors",
+          "säkerhetsvarning",
+          "inloggningsförsök",
+          "misstänkt aktivitet",
+          "obehörig",
+          "bedrägeri",
+          "prishöjning",
+          "prisändring",
+          "nytt pris",
+          "avgiftshöjning",
+          "ny avgift",
+          "faktura",
+          "kvitto",
+          "betalning misslyckades",
+          "förfallen",
+          "förnyelse",
+          "förnya",
+          "försäkring",
+          "skatt",
+          "skatteverket",
+          "deklaration",
+          "bolån",
+          "ränta",
+          "lön",
+          "anställning",
+          "avtal signerat",
+          "bankid"
+        ]
+      },
+      "sender_exclude_examples": [
+        "notifications@github.com",
+        "security@yourbank.com",
+        "noreply@skatteverket.se"
+      ],
+      "deliberately_omitted_single_words": [
+        {
+          "term": "terms",
+          "reason": "Too broad alone; can match contracts, loans, quotes, or job offers. Used only inside exact phrases or paired with change verbs."
+        },
+        {
+          "term": "policy",
+          "reason": "Too broad alone; can match insurance policies, HR policies, or return policies."
+        },
+        {
+          "term": "security",
+          "reason": "Can match account compromise warnings, 2FA notices, and breach alerts."
+        },
+        {
+          "term": "account",
+          "reason": "Can match sign-in notices, suspensions, password resets, and billing issues."
+        },
+        {
+          "term": "important update",
+          "reason": "Used for outages, recalls, banking changes, and urgent service messages."
+        },
+        {
+          "term": "fee",
+          "reason": "Appears in price/fee increases. Excluded from change triggers (unlike kguzek's personal filter) so financial changes stay visible."
+        },
+        {
+          "term": "action required",
+          "reason": "Too broad alone and often flags genuine account/payment/verification tasks. Removed from standalone triggers."
+        },
+        {
+          "term": "villkor",
+          "reason": "Too broad alone in Swedish; can match bank, insurance, loan, or employment notices."
+        },
+        {
+          "term": "avtalsvillkor",
+          "reason": "Often used by Swedish banks, insurers, telecoms, and landlords for meaningful contract changes."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "Gemini conversation (2026-12-30)",
+        "url": "https://gemini.google.com/",
+        "notes": "Built-in subscription manager guides, third-party tool privacy comparison, high-signal EN/SV keyword lists, compact Gmail syntax, and Proton Sieve script."
+      },
+      {
+        "name": "ChatGPT conversation (2026-12-30)",
+        "url": "https://chatgpt.com/",
+        "notes": "Bulk unsubscribe strategy, Clean Email MCP / self-hosted alternatives (n8n, Proton Bridge, Python), archive-first safety advice, and pairing change verbs with legal nouns."
+      },
+      {
+        "name": "richstokes Proton Mail T&C Gist",
+        "url": "https://gist.github.com/richstokes/500b2ae03cb636a6de7f51d26525b195",
+        "notes": "Two-group Sieve matching (change verbs AND legal nouns) with Proton spam-threshold skip."
+      },
+      {
+        "name": "kguzek Gmail Policy Update Filter Gist",
+        "url": "https://gist.github.com/kguzek/38e8207d63fb4f201c35c8d6e42bb15d",
+        "notes": "Curly-brace Gmail two-group syntax, sender exclusion example (-{notifications@github.com}), and Never send to Spam recommendation."
+      },
+      {
+        "name": "openjck/sieve-filter-terms-of-use",
+        "url": "https://github.com/openjck/sieve-filter-terms-of-use",
+        "notes": "Sieve structure with Proton spam skip, legal/privacy terms, and 'renew' exclusion."
+      },
+      {
+        "name": "Nikita Savchenko — Gmail Filter for Terms & Conditions",
+        "url": "https://nikitaeverywhere.com/posts/gmail-filter-terms-and-conditions-emails/",
+        "notes": "Practical archive/mark-as-read workflow and long-running subject pattern approach."
+      },
+      {
+        "name": "raineorshine/sieve-builder",
+        "url": "https://github.com/raineorshine/sieve-builder",
+        "notes": "Highlighted the ~600-character Gmail filter query reliability limit."
+      }
+    ]
+  },
+  "artifacts": {
+    "gmail_entries": [
+      {
+        "name": "Policy Updates — EN Exact (1/3)",
+        "subject": "{\"terms of service\" \"terms of use\" \"terms and conditions\" \"terms & conditions\" \"t&cs\" \"t and cs\" \"tos update\" \"privacy policy\" \"privacy notice\" \"privacy statement\" \"privacy update\" \"privacy updates\" \"user agreement\" \"subscriber agreement\" \"customer agreement\" \"account agreement\" \"legal agreement\" \"legal terms\" \"legal notice\" \"service terms\" \"master service agreement\" \"master services agreement\" \"acceptable use policy\" \"end user license agreement\" \"license agreement\" \"data processing addendum\" \"data processing agreement\" \"data processing\" \"cookie policy\" \"cookie notice\"}"
+      },
+      {
+        "name": "Policy Updates — EN Exact (2/3)",
+        "subject": "{\"updated our terms\" \"updated our privacy\" \"updated our policy\" \"updated our policies\" \"we've updated our terms\" \"we've updated our privacy\" \"we have updated our terms\" \"we have updated our privacy\" \"updates to our terms\" \"updates to our privacy\" \"updates to our policy\" \"updates to our policies\" \"changes to our terms\" \"changes to our privacy\" \"changes to our policy\" \"changes to our policies\" \"changes to the terms\" \"changes to the privacy\" \"policy update\" \"policy updates\" \"terms update\" \"terms updates\" \"notice of changes\" \"upcoming changes to our terms\"}"
+      },
+      {
+        "name": "Policy Updates — EN Exact (3/3)",
+        "subject": "{\"upcoming changes to our privacy\" \"upcoming changes to our policy\" \"gdpr update\" \"ccpa notice\" \"arbitration\" \"arbitration agreement\" \"dispute resolution\" \"binding arbitration\" \"community guidelines update\" \"platform terms\" \"developer terms\" \"api terms\" \"merchant terms\" \"seller terms\" \"buyer terms\" \"subprocessor\" \"sub-processor\" \"list of subprocessors\" \"california privacy notice\" \"eu privacy notice\" \"dsa transparency\" \"digital services act\" \"billing terms\"}"
+      },
+      {
+        "name": "Policy Updates — SV Exact (1/3)",
+        "subject": "{\"integritetspolicy\" \"dataskyddspolicy\" \"personuppgiftspolicy\" \"sekretesspolicy\" \"integritetsmeddelande\" \"integritetsinformation\" \"dataskyddsmeddelande\" \"behandling av personuppgifter\" \"personuppgiftsbehandling\" \"personuppgiftsbiträdesavtal\" \"användarvillkor\" \"allmänna villkor\" \"medlemsvillkor\" \"kundvillkor\" \"tjänstevillkor\" \"köpvillkor\" \"abonnemangsvillkor\" \"betalningsvillkor\" \"användaravtal\" \"medlemsavtal\" \"kundavtal\" \"uppdaterade villkor\" \"ändrade villkor\" \"nya villkor\" \"villkorsändring\" \"villkorsändringar\" \"ändringar i våra villkor\" \"ändringar i villkoren\"}"
+      },
+      {
+        "name": "Policy Updates — SV Exact (2/3)",
+        "subject": "{\"ändringar av våra villkor\" \"ändringar av villkoren\" \"uppdatering av villkor\" \"uppdatering av våra villkor\" \"uppdaterade användarvillkor\" \"uppdaterade allmänna villkor\" \"uppdaterad integritetspolicy\" \"ny integritetspolicy\" \"ändringar i vår integritetspolicy\" \"uppdatering av integritetspolicy\" \"uppdaterad dataskyddspolicy\" \"ny dataskyddspolicy\" \"uppdaterad personuppgiftspolicy\" \"uppdaterad sekretesspolicy\" \"uppdaterade policys\" \"uppdaterad policy\" \"ändringar i vår policy\" \"cookiepolicy\" \"kakpolicy\" \"cookie-policy\" \"gdpr-uppdatering\" \"information om gdpr\"}"
+      },
+      {
+        "name": "Policy Updates — SV Exact (3/3)",
+        "subject": "{\"nya användarvillkor\" \"nya allmänna villkor\" \"justering av villkor\" \"reviderade villkor\" \"reviderad integritetspolicy\" \"rättsligt meddelande\" \"juridiskt meddelande\" \"tvistlösning\" \"skiljeförfarande\" \"underbiträden\" \"underbiträdeslista\"}"
+      },
+      {
+        "name": "Policy Updates — EN Paired (1/3)",
+        "subject": "{\"update\" \"updates\" \"updated\" \"updating\" \"change\" \"changes\" \"changed\" \"changing\" \"amend\" \"amended\" \"amendment\" \"amending\" \"modify\" \"modified\" \"modification\" \"modifications\" \"revise\" \"revised\" \"revision\" \"revisions\" \"we've updated\" \"we have updated\" \"effective as of\" \"notice of changes\" \"review\" \"new\" \"upcoming\" \"important\"} {\"terms\" \"terms of service\" \"terms of use\" \"terms & conditions\" \"terms and conditions\" \"t&cs\" \"t and cs\" \"tos\" \"user agreement\" \"subscriber agreement\" \"customer agreement\" \"account agreement\" \"legal agreement\" \"service terms\" \"master service agreement\"}"
+      },
+      {
+        "name": "Policy Updates — EN Paired (2/3)",
+        "subject": "{\"update\" \"updates\" \"updated\" \"updating\" \"change\" \"changes\" \"changed\" \"changing\" \"amend\" \"amended\" \"amendment\" \"amending\" \"modify\" \"modified\" \"modification\" \"modifications\" \"revise\" \"revised\" \"revision\" \"revisions\" \"we've updated\" \"we have updated\" \"effective as of\" \"notice of changes\" \"review\" \"new\" \"upcoming\" \"important\"} {\"msa\" \"acceptable use policy\" \"aup\" \"privacy\" \"privacy policy\" \"privacy notice\" \"privacy statement\" \"cookie policy\" \"data processing\" \"data processing addendum\" \"dpa\" \"eula\" \"license agreement\" \"policy\" \"policies\" \"agreements\" \"legal notice\" \"legal\"}"
+      },
+      {
+        "name": "Policy Updates — EN Paired (3/3)",
+        "subject": "{\"update\" \"updates\" \"updated\" \"updating\" \"change\" \"changes\" \"changed\" \"changing\" \"amend\" \"amended\" \"amendment\" \"amending\" \"modify\" \"modified\" \"modification\" \"modifications\" \"revise\" \"revised\" \"revision\" \"revisions\" \"we've updated\" \"we have updated\" \"effective as of\" \"notice of changes\" \"review\" \"new\" \"upcoming\" \"important\"} {\"billing terms\"}"
+      },
+      {
+        "name": "Policy Updates — SV Paired",
+        "subject": "{\"uppdaterar\" \"uppdaterad\" \"uppdaterade\" \"uppdatering\" \"uppdateringar\" \"ändrar\" \"ändrad\" \"ändrade\" \"ändring\" \"ändringar\" \"ny\" \"nya\" \"nytt\" \"reviderad\" \"reviderade\" \"justering\" \"justerade\" \"träder i kraft\" \"börjar gälla\" \"viktig information\"} {\"villkor\" \"användarvillkor\" \"allmänna villkor\" \"medlemsvillkor\" \"kundvillkor\" \"tjänstevillkor\" \"köpvillkor\" \"abonnemangsvillkor\" \"integritetspolicy\" \"dataskyddspolicy\" \"personuppgiftspolicy\" \"sekretesspolicy\" \"personuppgifter\" \"dataskydd\" \"cookiepolicy\" \"kakpolicy\" \"policy\" \"policys\" \"användaravtal\" \"kundavtal\" \"medlemsavtal\"}"
+      }
+    ],
+    "gmail_archive_xml": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>\n\t<title>Mail Policy Filters</title>\n\t<id>tag:mail.google.com,2008:filters:mail-policy-filters</id>\n\t<updated>2026-12-30T19:10:34Z</updated>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Exact (1/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-archive-1</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;terms of service&quot; &quot;terms of use&quot; &quot;terms and conditions&quot; &quot;terms &amp; conditions&quot; &quot;t&amp;cs&quot; &quot;t and cs&quot; &quot;tos update&quot; &quot;privacy policy&quot; &quot;privacy notice&quot; &quot;privacy statement&quot; &quot;privacy update&quot; &quot;privacy updates&quot; &quot;user agreement&quot; &quot;subscriber agreement&quot; &quot;customer agreement&quot; &quot;account agreement&quot; &quot;legal agreement&quot; &quot;legal terms&quot; &quot;legal notice&quot; &quot;service terms&quot; &quot;master service agreement&quot; &quot;master services agreement&quot; &quot;acceptable use policy&quot; &quot;end user license agreement&quot; &quot;license agreement&quot; &quot;data processing addendum&quot; &quot;data processing agreement&quot; &quot;data processing&quot; &quot;cookie policy&quot; &quot;cookie notice&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='label' value='Policy Updates'/>\n\t\t<apps:property name='shouldArchive' value='true'/>\n\t\t<apps:property name='shouldMarkAsRead' value='true'/>\n\t\t<apps:property name='shouldNeverSpam' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Exact (2/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-archive-2</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;updated our terms&quot; &quot;updated our privacy&quot; &quot;updated our policy&quot; &quot;updated our policies&quot; &quot;we&#x27;ve updated our terms&quot; &quot;we&#x27;ve updated our privacy&quot; &quot;we have updated our terms&quot; &quot;we have updated our privacy&quot; &quot;updates to our terms&quot; &quot;updates to our privacy&quot; &quot;updates to our policy&quot; &quot;updates to our policies&quot; &quot;changes to our terms&quot; &quot;changes to our privacy&quot; &quot;changes to our policy&quot; &quot;changes to our policies&quot; &quot;changes to the terms&quot; &quot;changes to the privacy&quot; &quot;policy update&quot; &quot;policy updates&quot; &quot;terms update&quot; &quot;terms updates&quot; &quot;notice of changes&quot; &quot;upcoming changes to our terms&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='label' value='Policy Updates'/>\n\t\t<apps:property name='shouldArchive' value='true'/>\n\t\t<apps:property name='shouldMarkAsRead' value='true'/>\n\t\t<apps:property name='shouldNeverSpam' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Exact (3/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-archive-3</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;upcoming changes to our privacy&quot; &quot;upcoming changes to our policy&quot; &quot;gdpr update&quot; &quot;ccpa notice&quot; &quot;arbitration&quot; &quot;arbitration agreement&quot; &quot;dispute resolution&quot; &quot;binding arbitration&quot; &quot;community guidelines update&quot; &quot;platform terms&quot; &quot;developer terms&quot; &quot;api terms&quot; &quot;merchant terms&quot; &quot;seller terms&quot; &quot;buyer terms&quot; &quot;subprocessor&quot; &quot;sub-processor&quot; &quot;list of subprocessors&quot; &quot;california privacy notice&quot; &quot;eu privacy notice&quot; &quot;dsa transparency&quot; &quot;digital services act&quot; &quot;billing terms&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='label' value='Policy Updates'/>\n\t\t<apps:property name='shouldArchive' value='true'/>\n\t\t<apps:property name='shouldMarkAsRead' value='true'/>\n\t\t<apps:property name='shouldNeverSpam' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — SV Exact (1/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-archive-4</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;integritetspolicy&quot; &quot;dataskyddspolicy&quot; &quot;personuppgiftspolicy&quot; &quot;sekretesspolicy&quot; &quot;integritetsmeddelande&quot; &quot;integritetsinformation&quot; &quot;dataskyddsmeddelande&quot; &quot;behandling av personuppgifter&quot; &quot;personuppgiftsbehandling&quot; &quot;personuppgiftsbiträdesavtal&quot; &quot;användarvillkor&quot; &quot;allmänna villkor&quot; &quot;medlemsvillkor&quot; &quot;kundvillkor&quot; &quot;tjänstevillkor&quot; &quot;köpvillkor&quot; &quot;abonnemangsvillkor&quot; &quot;betalningsvillkor&quot; &quot;användaravtal&quot; &quot;medlemsavtal&quot; &quot;kundavtal&quot; &quot;uppdaterade villkor&quot; &quot;ändrade villkor&quot; &quot;nya villkor&quot; &quot;villkorsändring&quot; &quot;villkorsändringar&quot; &quot;ändringar i våra villkor&quot; &quot;ändringar i villkoren&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='label' value='Policy Updates'/>\n\t\t<apps:property name='shouldArchive' value='true'/>\n\t\t<apps:property name='shouldMarkAsRead' value='true'/>\n\t\t<apps:property name='shouldNeverSpam' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — SV Exact (2/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-archive-5</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;ändringar av våra villkor&quot; &quot;ändringar av villkoren&quot; &quot;uppdatering av villkor&quot; &quot;uppdatering av våra villkor&quot; &quot;uppdaterade användarvillkor&quot; &quot;uppdaterade allmänna villkor&quot; &quot;uppdaterad integritetspolicy&quot; &quot;ny integritetspolicy&quot; &quot;ändringar i vår integritetspolicy&quot; &quot;uppdatering av integritetspolicy&quot; &quot;uppdaterad dataskyddspolicy&quot; &quot;ny dataskyddspolicy&quot; &quot;uppdaterad personuppgiftspolicy&quot; &quot;uppdaterad sekretesspolicy&quot; &quot;uppdaterade policys&quot; &quot;uppdaterad policy&quot; &quot;ändringar i vår policy&quot; &quot;cookiepolicy&quot; &quot;kakpolicy&quot; &quot;cookie-policy&quot; &quot;gdpr-uppdatering&quot; &quot;information om gdpr&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='label' value='Policy Updates'/>\n\t\t<apps:property name='shouldArchive' value='true'/>\n\t\t<apps:property name='shouldMarkAsRead' value='true'/>\n\t\t<apps:property name='shouldNeverSpam' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — SV Exact (3/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-archive-6</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;nya användarvillkor&quot; &quot;nya allmänna villkor&quot; &quot;justering av villkor&quot; &quot;reviderade villkor&quot; &quot;reviderad integritetspolicy&quot; &quot;rättsligt meddelande&quot; &quot;juridiskt meddelande&quot; &quot;tvistlösning&quot; &quot;skiljeförfarande&quot; &quot;underbiträden&quot; &quot;underbiträdeslista&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='label' value='Policy Updates'/>\n\t\t<apps:property name='shouldArchive' value='true'/>\n\t\t<apps:property name='shouldMarkAsRead' value='true'/>\n\t\t<apps:property name='shouldNeverSpam' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Paired (1/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-archive-7</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;update&quot; &quot;updates&quot; &quot;updated&quot; &quot;updating&quot; &quot;change&quot; &quot;changes&quot; &quot;changed&quot; &quot;changing&quot; &quot;amend&quot; &quot;amended&quot; &quot;amendment&quot; &quot;amending&quot; &quot;modify&quot; &quot;modified&quot; &quot;modification&quot; &quot;modifications&quot; &quot;revise&quot; &quot;revised&quot; &quot;revision&quot; &quot;revisions&quot; &quot;we&#x27;ve updated&quot; &quot;we have updated&quot; &quot;effective as of&quot; &quot;notice of changes&quot; &quot;review&quot; &quot;new&quot; &quot;upcoming&quot; &quot;important&quot;} {&quot;terms&quot; &quot;terms of service&quot; &quot;terms of use&quot; &quot;terms &amp; conditions&quot; &quot;terms and conditions&quot; &quot;t&amp;cs&quot; &quot;t and cs&quot; &quot;tos&quot; &quot;user agreement&quot; &quot;subscriber agreement&quot; &quot;customer agreement&quot; &quot;account agreement&quot; &quot;legal agreement&quot; &quot;service terms&quot; &quot;master service agreement&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='label' value='Policy Updates'/>\n\t\t<apps:property name='shouldArchive' value='true'/>\n\t\t<apps:property name='shouldMarkAsRead' value='true'/>\n\t\t<apps:property name='shouldNeverSpam' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Paired (2/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-archive-8</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;update&quot; &quot;updates&quot; &quot;updated&quot; &quot;updating&quot; &quot;change&quot; &quot;changes&quot; &quot;changed&quot; &quot;changing&quot; &quot;amend&quot; &quot;amended&quot; &quot;amendment&quot; &quot;amending&quot; &quot;modify&quot; &quot;modified&quot; &quot;modification&quot; &quot;modifications&quot; &quot;revise&quot; &quot;revised&quot; &quot;revision&quot; &quot;revisions&quot; &quot;we&#x27;ve updated&quot; &quot;we have updated&quot; &quot;effective as of&quot; &quot;notice of changes&quot; &quot;review&quot; &quot;new&quot; &quot;upcoming&quot; &quot;important&quot;} {&quot;msa&quot; &quot;acceptable use policy&quot; &quot;aup&quot; &quot;privacy&quot; &quot;privacy policy&quot; &quot;privacy notice&quot; &quot;privacy statement&quot; &quot;cookie policy&quot; &quot;data processing&quot; &quot;data processing addendum&quot; &quot;dpa&quot; &quot;eula&quot; &quot;license agreement&quot; &quot;policy&quot; &quot;policies&quot; &quot;agreements&quot; &quot;legal notice&quot; &quot;legal&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='label' value='Policy Updates'/>\n\t\t<apps:property name='shouldArchive' value='true'/>\n\t\t<apps:property name='shouldMarkAsRead' value='true'/>\n\t\t<apps:property name='shouldNeverSpam' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Paired (3/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-archive-9</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;update&quot; &quot;updates&quot; &quot;updated&quot; &quot;updating&quot; &quot;change&quot; &quot;changes&quot; &quot;changed&quot; &quot;changing&quot; &quot;amend&quot; &quot;amended&quot; &quot;amendment&quot; &quot;amending&quot; &quot;modify&quot; &quot;modified&quot; &quot;modification&quot; &quot;modifications&quot; &quot;revise&quot; &quot;revised&quot; &quot;revision&quot; &quot;revisions&quot; &quot;we&#x27;ve updated&quot; &quot;we have updated&quot; &quot;effective as of&quot; &quot;notice of changes&quot; &quot;review&quot; &quot;new&quot; &quot;upcoming&quot; &quot;important&quot;} {&quot;billing terms&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='label' value='Policy Updates'/>\n\t\t<apps:property name='shouldArchive' value='true'/>\n\t\t<apps:property name='shouldMarkAsRead' value='true'/>\n\t\t<apps:property name='shouldNeverSpam' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — SV Paired</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-archive-10</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;uppdaterar&quot; &quot;uppdaterad&quot; &quot;uppdaterade&quot; &quot;uppdatering&quot; &quot;uppdateringar&quot; &quot;ändrar&quot; &quot;ändrad&quot; &quot;ändrade&quot; &quot;ändring&quot; &quot;ändringar&quot; &quot;ny&quot; &quot;nya&quot; &quot;nytt&quot; &quot;reviderad&quot; &quot;reviderade&quot; &quot;justering&quot; &quot;justerade&quot; &quot;träder i kraft&quot; &quot;börjar gälla&quot; &quot;viktig information&quot;} {&quot;villkor&quot; &quot;användarvillkor&quot; &quot;allmänna villkor&quot; &quot;medlemsvillkor&quot; &quot;kundvillkor&quot; &quot;tjänstevillkor&quot; &quot;köpvillkor&quot; &quot;abonnemangsvillkor&quot; &quot;integritetspolicy&quot; &quot;dataskyddspolicy&quot; &quot;personuppgiftspolicy&quot; &quot;sekretesspolicy&quot; &quot;personuppgifter&quot; &quot;dataskydd&quot; &quot;cookiepolicy&quot; &quot;kakpolicy&quot; &quot;policy&quot; &quot;policys&quot; &quot;användaravtal&quot; &quot;kundavtal&quot; &quot;medlemsavtal&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='label' value='Policy Updates'/>\n\t\t<apps:property name='shouldArchive' value='true'/>\n\t\t<apps:property name='shouldMarkAsRead' value='true'/>\n\t\t<apps:property name='shouldNeverSpam' value='true'/>\n\t</entry>\n</feed>\n",
+    "gmail_trash_xml": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>\n\t<title>Mail Policy Filters</title>\n\t<id>tag:mail.google.com,2008:filters:mail-policy-filters</id>\n\t<updated>2026-12-30T19:10:34Z</updated>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Exact (1/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-trash-1</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;terms of service&quot; &quot;terms of use&quot; &quot;terms and conditions&quot; &quot;terms &amp; conditions&quot; &quot;t&amp;cs&quot; &quot;t and cs&quot; &quot;tos update&quot; &quot;privacy policy&quot; &quot;privacy notice&quot; &quot;privacy statement&quot; &quot;privacy update&quot; &quot;privacy updates&quot; &quot;user agreement&quot; &quot;subscriber agreement&quot; &quot;customer agreement&quot; &quot;account agreement&quot; &quot;legal agreement&quot; &quot;legal terms&quot; &quot;legal notice&quot; &quot;service terms&quot; &quot;master service agreement&quot; &quot;master services agreement&quot; &quot;acceptable use policy&quot; &quot;end user license agreement&quot; &quot;license agreement&quot; &quot;data processing addendum&quot; &quot;data processing agreement&quot; &quot;data processing&quot; &quot;cookie policy&quot; &quot;cookie notice&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='shouldTrash' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Exact (2/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-trash-2</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;updated our terms&quot; &quot;updated our privacy&quot; &quot;updated our policy&quot; &quot;updated our policies&quot; &quot;we&#x27;ve updated our terms&quot; &quot;we&#x27;ve updated our privacy&quot; &quot;we have updated our terms&quot; &quot;we have updated our privacy&quot; &quot;updates to our terms&quot; &quot;updates to our privacy&quot; &quot;updates to our policy&quot; &quot;updates to our policies&quot; &quot;changes to our terms&quot; &quot;changes to our privacy&quot; &quot;changes to our policy&quot; &quot;changes to our policies&quot; &quot;changes to the terms&quot; &quot;changes to the privacy&quot; &quot;policy update&quot; &quot;policy updates&quot; &quot;terms update&quot; &quot;terms updates&quot; &quot;notice of changes&quot; &quot;upcoming changes to our terms&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='shouldTrash' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Exact (3/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-trash-3</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;upcoming changes to our privacy&quot; &quot;upcoming changes to our policy&quot; &quot;gdpr update&quot; &quot;ccpa notice&quot; &quot;arbitration&quot; &quot;arbitration agreement&quot; &quot;dispute resolution&quot; &quot;binding arbitration&quot; &quot;community guidelines update&quot; &quot;platform terms&quot; &quot;developer terms&quot; &quot;api terms&quot; &quot;merchant terms&quot; &quot;seller terms&quot; &quot;buyer terms&quot; &quot;subprocessor&quot; &quot;sub-processor&quot; &quot;list of subprocessors&quot; &quot;california privacy notice&quot; &quot;eu privacy notice&quot; &quot;dsa transparency&quot; &quot;digital services act&quot; &quot;billing terms&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='shouldTrash' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — SV Exact (1/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-trash-4</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;integritetspolicy&quot; &quot;dataskyddspolicy&quot; &quot;personuppgiftspolicy&quot; &quot;sekretesspolicy&quot; &quot;integritetsmeddelande&quot; &quot;integritetsinformation&quot; &quot;dataskyddsmeddelande&quot; &quot;behandling av personuppgifter&quot; &quot;personuppgiftsbehandling&quot; &quot;personuppgiftsbiträdesavtal&quot; &quot;användarvillkor&quot; &quot;allmänna villkor&quot; &quot;medlemsvillkor&quot; &quot;kundvillkor&quot; &quot;tjänstevillkor&quot; &quot;köpvillkor&quot; &quot;abonnemangsvillkor&quot; &quot;betalningsvillkor&quot; &quot;användaravtal&quot; &quot;medlemsavtal&quot; &quot;kundavtal&quot; &quot;uppdaterade villkor&quot; &quot;ändrade villkor&quot; &quot;nya villkor&quot; &quot;villkorsändring&quot; &quot;villkorsändringar&quot; &quot;ändringar i våra villkor&quot; &quot;ändringar i villkoren&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='shouldTrash' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — SV Exact (2/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-trash-5</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;ändringar av våra villkor&quot; &quot;ändringar av villkoren&quot; &quot;uppdatering av villkor&quot; &quot;uppdatering av våra villkor&quot; &quot;uppdaterade användarvillkor&quot; &quot;uppdaterade allmänna villkor&quot; &quot;uppdaterad integritetspolicy&quot; &quot;ny integritetspolicy&quot; &quot;ändringar i vår integritetspolicy&quot; &quot;uppdatering av integritetspolicy&quot; &quot;uppdaterad dataskyddspolicy&quot; &quot;ny dataskyddspolicy&quot; &quot;uppdaterad personuppgiftspolicy&quot; &quot;uppdaterad sekretesspolicy&quot; &quot;uppdaterade policys&quot; &quot;uppdaterad policy&quot; &quot;ändringar i vår policy&quot; &quot;cookiepolicy&quot; &quot;kakpolicy&quot; &quot;cookie-policy&quot; &quot;gdpr-uppdatering&quot; &quot;information om gdpr&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='shouldTrash' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — SV Exact (3/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-trash-6</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;nya användarvillkor&quot; &quot;nya allmänna villkor&quot; &quot;justering av villkor&quot; &quot;reviderade villkor&quot; &quot;reviderad integritetspolicy&quot; &quot;rättsligt meddelande&quot; &quot;juridiskt meddelande&quot; &quot;tvistlösning&quot; &quot;skiljeförfarande&quot; &quot;underbiträden&quot; &quot;underbiträdeslista&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='shouldTrash' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Paired (1/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-trash-7</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;update&quot; &quot;updates&quot; &quot;updated&quot; &quot;updating&quot; &quot;change&quot; &quot;changes&quot; &quot;changed&quot; &quot;changing&quot; &quot;amend&quot; &quot;amended&quot; &quot;amendment&quot; &quot;amending&quot; &quot;modify&quot; &quot;modified&quot; &quot;modification&quot; &quot;modifications&quot; &quot;revise&quot; &quot;revised&quot; &quot;revision&quot; &quot;revisions&quot; &quot;we&#x27;ve updated&quot; &quot;we have updated&quot; &quot;effective as of&quot; &quot;notice of changes&quot; &quot;review&quot; &quot;new&quot; &quot;upcoming&quot; &quot;important&quot;} {&quot;terms&quot; &quot;terms of service&quot; &quot;terms of use&quot; &quot;terms &amp; conditions&quot; &quot;terms and conditions&quot; &quot;t&amp;cs&quot; &quot;t and cs&quot; &quot;tos&quot; &quot;user agreement&quot; &quot;subscriber agreement&quot; &quot;customer agreement&quot; &quot;account agreement&quot; &quot;legal agreement&quot; &quot;service terms&quot; &quot;master service agreement&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='shouldTrash' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Paired (2/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-trash-8</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;update&quot; &quot;updates&quot; &quot;updated&quot; &quot;updating&quot; &quot;change&quot; &quot;changes&quot; &quot;changed&quot; &quot;changing&quot; &quot;amend&quot; &quot;amended&quot; &quot;amendment&quot; &quot;amending&quot; &quot;modify&quot; &quot;modified&quot; &quot;modification&quot; &quot;modifications&quot; &quot;revise&quot; &quot;revised&quot; &quot;revision&quot; &quot;revisions&quot; &quot;we&#x27;ve updated&quot; &quot;we have updated&quot; &quot;effective as of&quot; &quot;notice of changes&quot; &quot;review&quot; &quot;new&quot; &quot;upcoming&quot; &quot;important&quot;} {&quot;msa&quot; &quot;acceptable use policy&quot; &quot;aup&quot; &quot;privacy&quot; &quot;privacy policy&quot; &quot;privacy notice&quot; &quot;privacy statement&quot; &quot;cookie policy&quot; &quot;data processing&quot; &quot;data processing addendum&quot; &quot;dpa&quot; &quot;eula&quot; &quot;license agreement&quot; &quot;policy&quot; &quot;policies&quot; &quot;agreements&quot; &quot;legal notice&quot; &quot;legal&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='shouldTrash' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — EN Paired (3/3)</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-trash-9</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;update&quot; &quot;updates&quot; &quot;updated&quot; &quot;updating&quot; &quot;change&quot; &quot;changes&quot; &quot;changed&quot; &quot;changing&quot; &quot;amend&quot; &quot;amended&quot; &quot;amendment&quot; &quot;amending&quot; &quot;modify&quot; &quot;modified&quot; &quot;modification&quot; &quot;modifications&quot; &quot;revise&quot; &quot;revised&quot; &quot;revision&quot; &quot;revisions&quot; &quot;we&#x27;ve updated&quot; &quot;we have updated&quot; &quot;effective as of&quot; &quot;notice of changes&quot; &quot;review&quot; &quot;new&quot; &quot;upcoming&quot; &quot;important&quot;} {&quot;billing terms&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='shouldTrash' value='true'/>\n\t</entry>\n\t<entry>\n\t\t<category term='filter'></category>\n\t\t<title>Policy Updates — SV Paired</title>\n\t\t<id>tag:mail.google.com,2008:filter:mpf-trash-10</id>\n\t\t<updated>2026-12-30T19:10:34Z</updated>\n\t\t<content></content>\n\t\t<apps:property name='subject' value='{&quot;uppdaterar&quot; &quot;uppdaterad&quot; &quot;uppdaterade&quot; &quot;uppdatering&quot; &quot;uppdateringar&quot; &quot;ändrar&quot; &quot;ändrad&quot; &quot;ändrade&quot; &quot;ändring&quot; &quot;ändringar&quot; &quot;ny&quot; &quot;nya&quot; &quot;nytt&quot; &quot;reviderad&quot; &quot;reviderade&quot; &quot;justering&quot; &quot;justerade&quot; &quot;träder i kraft&quot; &quot;börjar gälla&quot; &quot;viktig information&quot;} {&quot;villkor&quot; &quot;användarvillkor&quot; &quot;allmänna villkor&quot; &quot;medlemsvillkor&quot; &quot;kundvillkor&quot; &quot;tjänstevillkor&quot; &quot;köpvillkor&quot; &quot;abonnemangsvillkor&quot; &quot;integritetspolicy&quot; &quot;dataskyddspolicy&quot; &quot;personuppgiftspolicy&quot; &quot;sekretesspolicy&quot; &quot;personuppgifter&quot; &quot;dataskydd&quot; &quot;cookiepolicy&quot; &quot;kakpolicy&quot; &quot;policy&quot; &quot;policys&quot; &quot;användaravtal&quot; &quot;kundavtal&quot; &quot;medlemsavtal&quot;}'/>\n\t\t<apps:property name='from' value='-notifications@github.com'/>\n\t\t<apps:property name='shouldTrash' value='true'/>\n\t</entry>\n</feed>\n",
+    "proton_archive_sieve": "# mail-policy-filters v1.0.0 (2026-12-30)\n# Target: Proton Mail\n# Mode: Move to \"Policy Updates\" and mark as read (safe starting mode)\n#\n# Important: Always check matches for 1-2 weeks before switching to Trash or Discard.\n# Before using archive mode, create the folder/label named: Policy Updates\n\nrequire [\"include\", \"environment\", \"variables\", \"relational\", \"comparator-i;ascii-numeric\", \"spamtest\", \"fileinto\", \"imap4flags\"];\n\n# Skip messages already classified as spam by Proton\nif allof (environment :matches \"vnd.proton.spam-threshold\" \"*\",\n          spamtest :value \"ge\" :comparator \"i;ascii-numeric\" \"${1}\") {\n  return;\n}\n\n# Safety exclusions: skip important financial, security, tax, or renewal subjects\nif header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n  \"password\",\n  \"reset your password\",\n  \"verification code\",\n  \"verify your\",\n  \"one-time\",\n  \"two-factor\",\n  \"2fa\",\n  \"security alert\",\n  \"sign-in attempt\",\n  \"login attempt\",\n  \"suspicious activity\",\n  \"unauthorized\",\n  \"fraud\",\n  \"price increase\",\n  \"new price\",\n  \"price change\",\n  \"subscription price\",\n  \"billing change\",\n  \"fee increase\",\n  \"rate change\",\n  \"invoice\",\n  \"receipt\",\n  \"payment failed\",\n  \"payment declined\",\n  \"overdue\",\n  \"renew\",\n  \"renewal\",\n  \"auto-renew\",\n  \"insurance\",\n  \"tax\",\n  \"mortgage\",\n  \"salary\",\n  \"employment\",\n  \"contract signed\",\n  \"docusign\",\n  \"lösenord\",\n  \"återställ lösenord\",\n  \"verifieringskod\",\n  \"bekräftelsekod\",\n  \"tvåfaktors\",\n  \"säkerhetsvarning\",\n  \"inloggningsförsök\",\n  \"misstänkt aktivitet\",\n  \"obehörig\",\n  \"bedrägeri\",\n  \"prishöjning\",\n  \"prisändring\",\n  \"nytt pris\",\n  \"avgiftshöjning\",\n  \"ny avgift\",\n  \"faktura\",\n  \"kvitto\",\n  \"betalning misslyckades\",\n  \"förfallen\",\n  \"förnyelse\",\n  \"förnya\",\n  \"försäkring\",\n  \"skatt\",\n  \"skatteverket\",\n  \"deklaration\",\n  \"bolån\",\n  \"ränta\",\n  \"lön\",\n  \"anställning\",\n  \"avtal signerat\",\n  \"bankid\"\n] {\n  stop;\n}\n\n# Rule 1: High-signal exact phrases (English + Swedish)\nif header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n  \"terms of service\",\n  \"terms of use\",\n  \"terms and conditions\",\n  \"terms & conditions\",\n  \"t&cs\",\n  \"t and cs\",\n  \"tos update\",\n  \"privacy policy\",\n  \"privacy notice\",\n  \"privacy statement\",\n  \"privacy update\",\n  \"privacy updates\",\n  \"user agreement\",\n  \"subscriber agreement\",\n  \"customer agreement\",\n  \"account agreement\",\n  \"legal agreement\",\n  \"legal terms\",\n  \"legal notice\",\n  \"service terms\",\n  \"master service agreement\",\n  \"master services agreement\",\n  \"acceptable use policy\",\n  \"end user license agreement\",\n  \"license agreement\",\n  \"data processing addendum\",\n  \"data processing agreement\",\n  \"data processing\",\n  \"cookie policy\",\n  \"cookie notice\",\n  \"updated our terms\",\n  \"updated our privacy\",\n  \"updated our policy\",\n  \"updated our policies\",\n  \"we've updated our terms\",\n  \"we've updated our privacy\",\n  \"we have updated our terms\",\n  \"we have updated our privacy\",\n  \"updates to our terms\",\n  \"updates to our privacy\",\n  \"updates to our policy\",\n  \"updates to our policies\",\n  \"changes to our terms\",\n  \"changes to our privacy\",\n  \"changes to our policy\",\n  \"changes to our policies\",\n  \"changes to the terms\",\n  \"changes to the privacy\",\n  \"policy update\",\n  \"policy updates\",\n  \"terms update\",\n  \"terms updates\",\n  \"notice of changes\",\n  \"upcoming changes to our terms\",\n  \"upcoming changes to our privacy\",\n  \"upcoming changes to our policy\",\n  \"gdpr update\",\n  \"ccpa notice\",\n  \"arbitration\",\n  \"arbitration agreement\",\n  \"dispute resolution\",\n  \"binding arbitration\",\n  \"community guidelines update\",\n  \"platform terms\",\n  \"developer terms\",\n  \"api terms\",\n  \"merchant terms\",\n  \"seller terms\",\n  \"buyer terms\",\n  \"subprocessor\",\n  \"sub-processor\",\n  \"list of subprocessors\",\n  \"california privacy notice\",\n  \"eu privacy notice\",\n  \"dsa transparency\",\n  \"digital services act\",\n  \"billing terms\",\n  \"integritetspolicy\",\n  \"dataskyddspolicy\",\n  \"personuppgiftspolicy\",\n  \"sekretesspolicy\",\n  \"integritetsmeddelande\",\n  \"integritetsinformation\",\n  \"dataskyddsmeddelande\",\n  \"behandling av personuppgifter\",\n  \"personuppgiftsbehandling\",\n  \"personuppgiftsbiträdesavtal\",\n  \"användarvillkor\",\n  \"allmänna villkor\",\n  \"medlemsvillkor\",\n  \"kundvillkor\",\n  \"tjänstevillkor\",\n  \"köpvillkor\",\n  \"abonnemangsvillkor\",\n  \"betalningsvillkor\",\n  \"användaravtal\",\n  \"medlemsavtal\",\n  \"kundavtal\",\n  \"uppdaterade villkor\",\n  \"ändrade villkor\",\n  \"nya villkor\",\n  \"villkorsändring\",\n  \"villkorsändringar\",\n  \"ändringar i våra villkor\",\n  \"ändringar i villkoren\",\n  \"ändringar av våra villkor\",\n  \"ändringar av villkoren\",\n  \"uppdatering av villkor\",\n  \"uppdatering av våra villkor\",\n  \"uppdaterade användarvillkor\",\n  \"uppdaterade allmänna villkor\",\n  \"uppdaterad integritetspolicy\",\n  \"ny integritetspolicy\",\n  \"ändringar i vår integritetspolicy\",\n  \"uppdatering av integritetspolicy\",\n  \"uppdaterad dataskyddspolicy\",\n  \"ny dataskyddspolicy\",\n  \"uppdaterad personuppgiftspolicy\",\n  \"uppdaterad sekretesspolicy\",\n  \"uppdaterade policys\",\n  \"uppdaterad policy\",\n  \"ändringar i vår policy\",\n  \"cookiepolicy\",\n  \"kakpolicy\",\n  \"cookie-policy\",\n  \"gdpr-uppdatering\",\n  \"information om gdpr\",\n  \"nya användarvillkor\",\n  \"nya allmänna villkor\",\n  \"justering av villkor\",\n  \"reviderade villkor\",\n  \"reviderad integritetspolicy\",\n  \"rättsligt meddelande\",\n  \"juridiskt meddelande\",\n  \"tvistlösning\",\n  \"skiljeförfarande\",\n  \"underbiträden\",\n  \"underbiträdeslista\"\n] {\n  fileinto \"Policy Updates\";\n  addflag \"\\\\Seen\";\n  stop;\n}\n\n# Rule 2: Paired English match (change verb AND legal noun)\nif allof (\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"update\",\n    \"updates\",\n    \"updated\",\n    \"updating\",\n    \"change\",\n    \"changes\",\n    \"changed\",\n    \"changing\",\n    \"amend\",\n    \"amended\",\n    \"amendment\",\n    \"amending\",\n    \"modify\",\n    \"modified\",\n    \"modification\",\n    \"modifications\",\n    \"revise\",\n    \"revised\",\n    \"revision\",\n    \"revisions\",\n    \"we've updated\",\n    \"we have updated\",\n    \"effective as of\",\n    \"notice of changes\",\n    \"review\",\n    \"new\",\n    \"upcoming\",\n    \"important\"\n  ],\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"terms\",\n    \"terms of service\",\n    \"terms of use\",\n    \"terms & conditions\",\n    \"terms and conditions\",\n    \"t&cs\",\n    \"t and cs\",\n    \"tos\",\n    \"user agreement\",\n    \"subscriber agreement\",\n    \"customer agreement\",\n    \"account agreement\",\n    \"legal agreement\",\n    \"service terms\",\n    \"master service agreement\",\n    \"msa\",\n    \"acceptable use policy\",\n    \"aup\",\n    \"privacy\",\n    \"privacy policy\",\n    \"privacy notice\",\n    \"privacy statement\",\n    \"cookie policy\",\n    \"data processing\",\n    \"data processing addendum\",\n    \"dpa\",\n    \"eula\",\n    \"license agreement\",\n    \"policy\",\n    \"policies\",\n    \"agreements\",\n    \"legal notice\",\n    \"legal\",\n    \"billing terms\"\n  ]\n) {\n  fileinto \"Policy Updates\";\n  addflag \"\\\\Seen\";\n  stop;\n}\n\n# Rule 3: Paired Swedish match (ändringsord AND juridiskt ord)\nif allof (\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"uppdaterar\",\n    \"uppdaterad\",\n    \"uppdaterade\",\n    \"uppdatering\",\n    \"uppdateringar\",\n    \"ändrar\",\n    \"ändrad\",\n    \"ändrade\",\n    \"ändring\",\n    \"ändringar\",\n    \"ny\",\n    \"nya\",\n    \"nytt\",\n    \"reviderad\",\n    \"reviderade\",\n    \"justering\",\n    \"justerade\",\n    \"träder i kraft\",\n    \"börjar gälla\",\n    \"viktig information\"\n  ],\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"villkor\",\n    \"användarvillkor\",\n    \"allmänna villkor\",\n    \"medlemsvillkor\",\n    \"kundvillkor\",\n    \"tjänstevillkor\",\n    \"köpvillkor\",\n    \"abonnemangsvillkor\",\n    \"integritetspolicy\",\n    \"dataskyddspolicy\",\n    \"personuppgiftspolicy\",\n    \"sekretesspolicy\",\n    \"personuppgifter\",\n    \"dataskydd\",\n    \"cookiepolicy\",\n    \"kakpolicy\",\n    \"policy\",\n    \"policys\",\n    \"användaravtal\",\n    \"kundavtal\",\n    \"medlemsavtal\"\n  ]\n) {\n  fileinto \"Policy Updates\";\n  addflag \"\\\\Seen\";\n  stop;\n}\n",
+    "proton_trash_sieve": "# mail-policy-filters v1.0.0 (2026-12-30)\n# Target: Proton Mail\n# Mode: Move to Trash (auto-deleted after ~30 days)\n#\n# Important: Always check matches for 1-2 weeks before switching to Trash or Discard.\n# Before using archive mode, create the folder/label named: Policy Updates\n\nrequire [\"include\", \"environment\", \"variables\", \"relational\", \"comparator-i;ascii-numeric\", \"spamtest\", \"fileinto\", \"imap4flags\"];\n\n# Skip messages already classified as spam by Proton\nif allof (environment :matches \"vnd.proton.spam-threshold\" \"*\",\n          spamtest :value \"ge\" :comparator \"i;ascii-numeric\" \"${1}\") {\n  return;\n}\n\n# Safety exclusions: skip important financial, security, tax, or renewal subjects\nif header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n  \"password\",\n  \"reset your password\",\n  \"verification code\",\n  \"verify your\",\n  \"one-time\",\n  \"two-factor\",\n  \"2fa\",\n  \"security alert\",\n  \"sign-in attempt\",\n  \"login attempt\",\n  \"suspicious activity\",\n  \"unauthorized\",\n  \"fraud\",\n  \"price increase\",\n  \"new price\",\n  \"price change\",\n  \"subscription price\",\n  \"billing change\",\n  \"fee increase\",\n  \"rate change\",\n  \"invoice\",\n  \"receipt\",\n  \"payment failed\",\n  \"payment declined\",\n  \"overdue\",\n  \"renew\",\n  \"renewal\",\n  \"auto-renew\",\n  \"insurance\",\n  \"tax\",\n  \"mortgage\",\n  \"salary\",\n  \"employment\",\n  \"contract signed\",\n  \"docusign\",\n  \"lösenord\",\n  \"återställ lösenord\",\n  \"verifieringskod\",\n  \"bekräftelsekod\",\n  \"tvåfaktors\",\n  \"säkerhetsvarning\",\n  \"inloggningsförsök\",\n  \"misstänkt aktivitet\",\n  \"obehörig\",\n  \"bedrägeri\",\n  \"prishöjning\",\n  \"prisändring\",\n  \"nytt pris\",\n  \"avgiftshöjning\",\n  \"ny avgift\",\n  \"faktura\",\n  \"kvitto\",\n  \"betalning misslyckades\",\n  \"förfallen\",\n  \"förnyelse\",\n  \"förnya\",\n  \"försäkring\",\n  \"skatt\",\n  \"skatteverket\",\n  \"deklaration\",\n  \"bolån\",\n  \"ränta\",\n  \"lön\",\n  \"anställning\",\n  \"avtal signerat\",\n  \"bankid\"\n] {\n  stop;\n}\n\n# Rule 1: High-signal exact phrases (English + Swedish)\nif header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n  \"terms of service\",\n  \"terms of use\",\n  \"terms and conditions\",\n  \"terms & conditions\",\n  \"t&cs\",\n  \"t and cs\",\n  \"tos update\",\n  \"privacy policy\",\n  \"privacy notice\",\n  \"privacy statement\",\n  \"privacy update\",\n  \"privacy updates\",\n  \"user agreement\",\n  \"subscriber agreement\",\n  \"customer agreement\",\n  \"account agreement\",\n  \"legal agreement\",\n  \"legal terms\",\n  \"legal notice\",\n  \"service terms\",\n  \"master service agreement\",\n  \"master services agreement\",\n  \"acceptable use policy\",\n  \"end user license agreement\",\n  \"license agreement\",\n  \"data processing addendum\",\n  \"data processing agreement\",\n  \"data processing\",\n  \"cookie policy\",\n  \"cookie notice\",\n  \"updated our terms\",\n  \"updated our privacy\",\n  \"updated our policy\",\n  \"updated our policies\",\n  \"we've updated our terms\",\n  \"we've updated our privacy\",\n  \"we have updated our terms\",\n  \"we have updated our privacy\",\n  \"updates to our terms\",\n  \"updates to our privacy\",\n  \"updates to our policy\",\n  \"updates to our policies\",\n  \"changes to our terms\",\n  \"changes to our privacy\",\n  \"changes to our policy\",\n  \"changes to our policies\",\n  \"changes to the terms\",\n  \"changes to the privacy\",\n  \"policy update\",\n  \"policy updates\",\n  \"terms update\",\n  \"terms updates\",\n  \"notice of changes\",\n  \"upcoming changes to our terms\",\n  \"upcoming changes to our privacy\",\n  \"upcoming changes to our policy\",\n  \"gdpr update\",\n  \"ccpa notice\",\n  \"arbitration\",\n  \"arbitration agreement\",\n  \"dispute resolution\",\n  \"binding arbitration\",\n  \"community guidelines update\",\n  \"platform terms\",\n  \"developer terms\",\n  \"api terms\",\n  \"merchant terms\",\n  \"seller terms\",\n  \"buyer terms\",\n  \"subprocessor\",\n  \"sub-processor\",\n  \"list of subprocessors\",\n  \"california privacy notice\",\n  \"eu privacy notice\",\n  \"dsa transparency\",\n  \"digital services act\",\n  \"billing terms\",\n  \"integritetspolicy\",\n  \"dataskyddspolicy\",\n  \"personuppgiftspolicy\",\n  \"sekretesspolicy\",\n  \"integritetsmeddelande\",\n  \"integritetsinformation\",\n  \"dataskyddsmeddelande\",\n  \"behandling av personuppgifter\",\n  \"personuppgiftsbehandling\",\n  \"personuppgiftsbiträdesavtal\",\n  \"användarvillkor\",\n  \"allmänna villkor\",\n  \"medlemsvillkor\",\n  \"kundvillkor\",\n  \"tjänstevillkor\",\n  \"köpvillkor\",\n  \"abonnemangsvillkor\",\n  \"betalningsvillkor\",\n  \"användaravtal\",\n  \"medlemsavtal\",\n  \"kundavtal\",\n  \"uppdaterade villkor\",\n  \"ändrade villkor\",\n  \"nya villkor\",\n  \"villkorsändring\",\n  \"villkorsändringar\",\n  \"ändringar i våra villkor\",\n  \"ändringar i villkoren\",\n  \"ändringar av våra villkor\",\n  \"ändringar av villkoren\",\n  \"uppdatering av villkor\",\n  \"uppdatering av våra villkor\",\n  \"uppdaterade användarvillkor\",\n  \"uppdaterade allmänna villkor\",\n  \"uppdaterad integritetspolicy\",\n  \"ny integritetspolicy\",\n  \"ändringar i vår integritetspolicy\",\n  \"uppdatering av integritetspolicy\",\n  \"uppdaterad dataskyddspolicy\",\n  \"ny dataskyddspolicy\",\n  \"uppdaterad personuppgiftspolicy\",\n  \"uppdaterad sekretesspolicy\",\n  \"uppdaterade policys\",\n  \"uppdaterad policy\",\n  \"ändringar i vår policy\",\n  \"cookiepolicy\",\n  \"kakpolicy\",\n  \"cookie-policy\",\n  \"gdpr-uppdatering\",\n  \"information om gdpr\",\n  \"nya användarvillkor\",\n  \"nya allmänna villkor\",\n  \"justering av villkor\",\n  \"reviderade villkor\",\n  \"reviderad integritetspolicy\",\n  \"rättsligt meddelande\",\n  \"juridiskt meddelande\",\n  \"tvistlösning\",\n  \"skiljeförfarande\",\n  \"underbiträden\",\n  \"underbiträdeslista\"\n] {\n  fileinto \"trash\";\n  stop;\n}\n\n# Rule 2: Paired English match (change verb AND legal noun)\nif allof (\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"update\",\n    \"updates\",\n    \"updated\",\n    \"updating\",\n    \"change\",\n    \"changes\",\n    \"changed\",\n    \"changing\",\n    \"amend\",\n    \"amended\",\n    \"amendment\",\n    \"amending\",\n    \"modify\",\n    \"modified\",\n    \"modification\",\n    \"modifications\",\n    \"revise\",\n    \"revised\",\n    \"revision\",\n    \"revisions\",\n    \"we've updated\",\n    \"we have updated\",\n    \"effective as of\",\n    \"notice of changes\",\n    \"review\",\n    \"new\",\n    \"upcoming\",\n    \"important\"\n  ],\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"terms\",\n    \"terms of service\",\n    \"terms of use\",\n    \"terms & conditions\",\n    \"terms and conditions\",\n    \"t&cs\",\n    \"t and cs\",\n    \"tos\",\n    \"user agreement\",\n    \"subscriber agreement\",\n    \"customer agreement\",\n    \"account agreement\",\n    \"legal agreement\",\n    \"service terms\",\n    \"master service agreement\",\n    \"msa\",\n    \"acceptable use policy\",\n    \"aup\",\n    \"privacy\",\n    \"privacy policy\",\n    \"privacy notice\",\n    \"privacy statement\",\n    \"cookie policy\",\n    \"data processing\",\n    \"data processing addendum\",\n    \"dpa\",\n    \"eula\",\n    \"license agreement\",\n    \"policy\",\n    \"policies\",\n    \"agreements\",\n    \"legal notice\",\n    \"legal\",\n    \"billing terms\"\n  ]\n) {\n  fileinto \"trash\";\n  stop;\n}\n\n# Rule 3: Paired Swedish match (ändringsord AND juridiskt ord)\nif allof (\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"uppdaterar\",\n    \"uppdaterad\",\n    \"uppdaterade\",\n    \"uppdatering\",\n    \"uppdateringar\",\n    \"ändrar\",\n    \"ändrad\",\n    \"ändrade\",\n    \"ändring\",\n    \"ändringar\",\n    \"ny\",\n    \"nya\",\n    \"nytt\",\n    \"reviderad\",\n    \"reviderade\",\n    \"justering\",\n    \"justerade\",\n    \"träder i kraft\",\n    \"börjar gälla\",\n    \"viktig information\"\n  ],\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"villkor\",\n    \"användarvillkor\",\n    \"allmänna villkor\",\n    \"medlemsvillkor\",\n    \"kundvillkor\",\n    \"tjänstevillkor\",\n    \"köpvillkor\",\n    \"abonnemangsvillkor\",\n    \"integritetspolicy\",\n    \"dataskyddspolicy\",\n    \"personuppgiftspolicy\",\n    \"sekretesspolicy\",\n    \"personuppgifter\",\n    \"dataskydd\",\n    \"cookiepolicy\",\n    \"kakpolicy\",\n    \"policy\",\n    \"policys\",\n    \"användaravtal\",\n    \"kundavtal\",\n    \"medlemsavtal\"\n  ]\n) {\n  fileinto \"trash\";\n  stop;\n}\n",
+    "proton_discard_sieve": "# mail-policy-filters v1.0.0 (2026-12-30)\n# Target: Proton Mail\n# Mode: WARNING: Permanently discard without saving to Trash!\n#\n# Important: Always check matches for 1-2 weeks before switching to Trash or Discard.\n# Before using archive mode, create the folder/label named: Policy Updates\n\nrequire [\"include\", \"environment\", \"variables\", \"relational\", \"comparator-i;ascii-numeric\", \"spamtest\", \"fileinto\", \"imap4flags\"];\n\n# Skip messages already classified as spam by Proton\nif allof (environment :matches \"vnd.proton.spam-threshold\" \"*\",\n          spamtest :value \"ge\" :comparator \"i;ascii-numeric\" \"${1}\") {\n  return;\n}\n\n# Safety exclusions: skip important financial, security, tax, or renewal subjects\nif header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n  \"password\",\n  \"reset your password\",\n  \"verification code\",\n  \"verify your\",\n  \"one-time\",\n  \"two-factor\",\n  \"2fa\",\n  \"security alert\",\n  \"sign-in attempt\",\n  \"login attempt\",\n  \"suspicious activity\",\n  \"unauthorized\",\n  \"fraud\",\n  \"price increase\",\n  \"new price\",\n  \"price change\",\n  \"subscription price\",\n  \"billing change\",\n  \"fee increase\",\n  \"rate change\",\n  \"invoice\",\n  \"receipt\",\n  \"payment failed\",\n  \"payment declined\",\n  \"overdue\",\n  \"renew\",\n  \"renewal\",\n  \"auto-renew\",\n  \"insurance\",\n  \"tax\",\n  \"mortgage\",\n  \"salary\",\n  \"employment\",\n  \"contract signed\",\n  \"docusign\",\n  \"lösenord\",\n  \"återställ lösenord\",\n  \"verifieringskod\",\n  \"bekräftelsekod\",\n  \"tvåfaktors\",\n  \"säkerhetsvarning\",\n  \"inloggningsförsök\",\n  \"misstänkt aktivitet\",\n  \"obehörig\",\n  \"bedrägeri\",\n  \"prishöjning\",\n  \"prisändring\",\n  \"nytt pris\",\n  \"avgiftshöjning\",\n  \"ny avgift\",\n  \"faktura\",\n  \"kvitto\",\n  \"betalning misslyckades\",\n  \"förfallen\",\n  \"förnyelse\",\n  \"förnya\",\n  \"försäkring\",\n  \"skatt\",\n  \"skatteverket\",\n  \"deklaration\",\n  \"bolån\",\n  \"ränta\",\n  \"lön\",\n  \"anställning\",\n  \"avtal signerat\",\n  \"bankid\"\n] {\n  stop;\n}\n\n# Rule 1: High-signal exact phrases (English + Swedish)\nif header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n  \"terms of service\",\n  \"terms of use\",\n  \"terms and conditions\",\n  \"terms & conditions\",\n  \"t&cs\",\n  \"t and cs\",\n  \"tos update\",\n  \"privacy policy\",\n  \"privacy notice\",\n  \"privacy statement\",\n  \"privacy update\",\n  \"privacy updates\",\n  \"user agreement\",\n  \"subscriber agreement\",\n  \"customer agreement\",\n  \"account agreement\",\n  \"legal agreement\",\n  \"legal terms\",\n  \"legal notice\",\n  \"service terms\",\n  \"master service agreement\",\n  \"master services agreement\",\n  \"acceptable use policy\",\n  \"end user license agreement\",\n  \"license agreement\",\n  \"data processing addendum\",\n  \"data processing agreement\",\n  \"data processing\",\n  \"cookie policy\",\n  \"cookie notice\",\n  \"updated our terms\",\n  \"updated our privacy\",\n  \"updated our policy\",\n  \"updated our policies\",\n  \"we've updated our terms\",\n  \"we've updated our privacy\",\n  \"we have updated our terms\",\n  \"we have updated our privacy\",\n  \"updates to our terms\",\n  \"updates to our privacy\",\n  \"updates to our policy\",\n  \"updates to our policies\",\n  \"changes to our terms\",\n  \"changes to our privacy\",\n  \"changes to our policy\",\n  \"changes to our policies\",\n  \"changes to the terms\",\n  \"changes to the privacy\",\n  \"policy update\",\n  \"policy updates\",\n  \"terms update\",\n  \"terms updates\",\n  \"notice of changes\",\n  \"upcoming changes to our terms\",\n  \"upcoming changes to our privacy\",\n  \"upcoming changes to our policy\",\n  \"gdpr update\",\n  \"ccpa notice\",\n  \"arbitration\",\n  \"arbitration agreement\",\n  \"dispute resolution\",\n  \"binding arbitration\",\n  \"community guidelines update\",\n  \"platform terms\",\n  \"developer terms\",\n  \"api terms\",\n  \"merchant terms\",\n  \"seller terms\",\n  \"buyer terms\",\n  \"subprocessor\",\n  \"sub-processor\",\n  \"list of subprocessors\",\n  \"california privacy notice\",\n  \"eu privacy notice\",\n  \"dsa transparency\",\n  \"digital services act\",\n  \"billing terms\",\n  \"integritetspolicy\",\n  \"dataskyddspolicy\",\n  \"personuppgiftspolicy\",\n  \"sekretesspolicy\",\n  \"integritetsmeddelande\",\n  \"integritetsinformation\",\n  \"dataskyddsmeddelande\",\n  \"behandling av personuppgifter\",\n  \"personuppgiftsbehandling\",\n  \"personuppgiftsbiträdesavtal\",\n  \"användarvillkor\",\n  \"allmänna villkor\",\n  \"medlemsvillkor\",\n  \"kundvillkor\",\n  \"tjänstevillkor\",\n  \"köpvillkor\",\n  \"abonnemangsvillkor\",\n  \"betalningsvillkor\",\n  \"användaravtal\",\n  \"medlemsavtal\",\n  \"kundavtal\",\n  \"uppdaterade villkor\",\n  \"ändrade villkor\",\n  \"nya villkor\",\n  \"villkorsändring\",\n  \"villkorsändringar\",\n  \"ändringar i våra villkor\",\n  \"ändringar i villkoren\",\n  \"ändringar av våra villkor\",\n  \"ändringar av villkoren\",\n  \"uppdatering av villkor\",\n  \"uppdatering av våra villkor\",\n  \"uppdaterade användarvillkor\",\n  \"uppdaterade allmänna villkor\",\n  \"uppdaterad integritetspolicy\",\n  \"ny integritetspolicy\",\n  \"ändringar i vår integritetspolicy\",\n  \"uppdatering av integritetspolicy\",\n  \"uppdaterad dataskyddspolicy\",\n  \"ny dataskyddspolicy\",\n  \"uppdaterad personuppgiftspolicy\",\n  \"uppdaterad sekretesspolicy\",\n  \"uppdaterade policys\",\n  \"uppdaterad policy\",\n  \"ändringar i vår policy\",\n  \"cookiepolicy\",\n  \"kakpolicy\",\n  \"cookie-policy\",\n  \"gdpr-uppdatering\",\n  \"information om gdpr\",\n  \"nya användarvillkor\",\n  \"nya allmänna villkor\",\n  \"justering av villkor\",\n  \"reviderade villkor\",\n  \"reviderad integritetspolicy\",\n  \"rättsligt meddelande\",\n  \"juridiskt meddelande\",\n  \"tvistlösning\",\n  \"skiljeförfarande\",\n  \"underbiträden\",\n  \"underbiträdeslista\"\n] {\n  discard;\n  stop;\n}\n\n# Rule 2: Paired English match (change verb AND legal noun)\nif allof (\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"update\",\n    \"updates\",\n    \"updated\",\n    \"updating\",\n    \"change\",\n    \"changes\",\n    \"changed\",\n    \"changing\",\n    \"amend\",\n    \"amended\",\n    \"amendment\",\n    \"amending\",\n    \"modify\",\n    \"modified\",\n    \"modification\",\n    \"modifications\",\n    \"revise\",\n    \"revised\",\n    \"revision\",\n    \"revisions\",\n    \"we've updated\",\n    \"we have updated\",\n    \"effective as of\",\n    \"notice of changes\",\n    \"review\",\n    \"new\",\n    \"upcoming\",\n    \"important\"\n  ],\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"terms\",\n    \"terms of service\",\n    \"terms of use\",\n    \"terms & conditions\",\n    \"terms and conditions\",\n    \"t&cs\",\n    \"t and cs\",\n    \"tos\",\n    \"user agreement\",\n    \"subscriber agreement\",\n    \"customer agreement\",\n    \"account agreement\",\n    \"legal agreement\",\n    \"service terms\",\n    \"master service agreement\",\n    \"msa\",\n    \"acceptable use policy\",\n    \"aup\",\n    \"privacy\",\n    \"privacy policy\",\n    \"privacy notice\",\n    \"privacy statement\",\n    \"cookie policy\",\n    \"data processing\",\n    \"data processing addendum\",\n    \"dpa\",\n    \"eula\",\n    \"license agreement\",\n    \"policy\",\n    \"policies\",\n    \"agreements\",\n    \"legal notice\",\n    \"legal\",\n    \"billing terms\"\n  ]\n) {\n  discard;\n  stop;\n}\n\n# Rule 3: Paired Swedish match (ändringsord AND juridiskt ord)\nif allof (\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"uppdaterar\",\n    \"uppdaterad\",\n    \"uppdaterade\",\n    \"uppdatering\",\n    \"uppdateringar\",\n    \"ändrar\",\n    \"ändrad\",\n    \"ändrade\",\n    \"ändring\",\n    \"ändringar\",\n    \"ny\",\n    \"nya\",\n    \"nytt\",\n    \"reviderad\",\n    \"reviderade\",\n    \"justering\",\n    \"justerade\",\n    \"träder i kraft\",\n    \"börjar gälla\",\n    \"viktig information\"\n  ],\n  header :comparator \"i;unicode-casemap\" :contains \"Subject\" [\n    \"villkor\",\n    \"användarvillkor\",\n    \"allmänna villkor\",\n    \"medlemsvillkor\",\n    \"kundvillkor\",\n    \"tjänstevillkor\",\n    \"köpvillkor\",\n    \"abonnemangsvillkor\",\n    \"integritetspolicy\",\n    \"dataskyddspolicy\",\n    \"personuppgiftspolicy\",\n    \"sekretesspolicy\",\n    \"personuppgifter\",\n    \"dataskydd\",\n    \"cookiepolicy\",\n    \"kakpolicy\",\n    \"policy\",\n    \"policys\",\n    \"användaravtal\",\n    \"kundavtal\",\n    \"medlemsavtal\"\n  ]\n) {\n  discard;\n  stop;\n}\n",
+    "generic_archive_sieve": "# mail-policy-filters v1.0.0 (2026-12-30)\n# Target: Generic Sieve (Fastmail / Dovecot / Roundcube / Stalwart)\n# Mode: Move to \"Policy Updates\" and mark as read (safe starting mode)\n#\n# Important: Always check matches for 1-2 weeks before switching to Trash or Discard.\n# Before using archive mode, create the folder/label named: Policy Updates\n\nrequire [\"fileinto\", \"imap4flags\"];\n\n# Safety exclusions: skip important financial, security, tax, or renewal subjects\nif header :contains \"Subject\" [\n  \"password\",\n  \"reset your password\",\n  \"verification code\",\n  \"verify your\",\n  \"one-time\",\n  \"two-factor\",\n  \"2fa\",\n  \"security alert\",\n  \"sign-in attempt\",\n  \"login attempt\",\n  \"suspicious activity\",\n  \"unauthorized\",\n  \"fraud\",\n  \"price increase\",\n  \"new price\",\n  \"price change\",\n  \"subscription price\",\n  \"billing change\",\n  \"fee increase\",\n  \"rate change\",\n  \"invoice\",\n  \"receipt\",\n  \"payment failed\",\n  \"payment declined\",\n  \"overdue\",\n  \"renew\",\n  \"renewal\",\n  \"auto-renew\",\n  \"insurance\",\n  \"tax\",\n  \"mortgage\",\n  \"salary\",\n  \"employment\",\n  \"contract signed\",\n  \"docusign\",\n  \"lösenord\",\n  \"återställ lösenord\",\n  \"verifieringskod\",\n  \"bekräftelsekod\",\n  \"tvåfaktors\",\n  \"säkerhetsvarning\",\n  \"inloggningsförsök\",\n  \"misstänkt aktivitet\",\n  \"obehörig\",\n  \"bedrägeri\",\n  \"prishöjning\",\n  \"prisändring\",\n  \"nytt pris\",\n  \"avgiftshöjning\",\n  \"ny avgift\",\n  \"faktura\",\n  \"kvitto\",\n  \"betalning misslyckades\",\n  \"förfallen\",\n  \"förnyelse\",\n  \"förnya\",\n  \"försäkring\",\n  \"skatt\",\n  \"skatteverket\",\n  \"deklaration\",\n  \"bolån\",\n  \"ränta\",\n  \"lön\",\n  \"anställning\",\n  \"avtal signerat\",\n  \"bankid\"\n] {\n  stop;\n}\n\n# Rule 1: High-signal exact phrases (English + Swedish)\nif header :contains \"Subject\" [\n  \"terms of service\",\n  \"terms of use\",\n  \"terms and conditions\",\n  \"terms & conditions\",\n  \"t&cs\",\n  \"t and cs\",\n  \"tos update\",\n  \"privacy policy\",\n  \"privacy notice\",\n  \"privacy statement\",\n  \"privacy update\",\n  \"privacy updates\",\n  \"user agreement\",\n  \"subscriber agreement\",\n  \"customer agreement\",\n  \"account agreement\",\n  \"legal agreement\",\n  \"legal terms\",\n  \"legal notice\",\n  \"service terms\",\n  \"master service agreement\",\n  \"master services agreement\",\n  \"acceptable use policy\",\n  \"end user license agreement\",\n  \"license agreement\",\n  \"data processing addendum\",\n  \"data processing agreement\",\n  \"data processing\",\n  \"cookie policy\",\n  \"cookie notice\",\n  \"updated our terms\",\n  \"updated our privacy\",\n  \"updated our policy\",\n  \"updated our policies\",\n  \"we've updated our terms\",\n  \"we've updated our privacy\",\n  \"we have updated our terms\",\n  \"we have updated our privacy\",\n  \"updates to our terms\",\n  \"updates to our privacy\",\n  \"updates to our policy\",\n  \"updates to our policies\",\n  \"changes to our terms\",\n  \"changes to our privacy\",\n  \"changes to our policy\",\n  \"changes to our policies\",\n  \"changes to the terms\",\n  \"changes to the privacy\",\n  \"policy update\",\n  \"policy updates\",\n  \"terms update\",\n  \"terms updates\",\n  \"notice of changes\",\n  \"upcoming changes to our terms\",\n  \"upcoming changes to our privacy\",\n  \"upcoming changes to our policy\",\n  \"gdpr update\",\n  \"ccpa notice\",\n  \"arbitration\",\n  \"arbitration agreement\",\n  \"dispute resolution\",\n  \"binding arbitration\",\n  \"community guidelines update\",\n  \"platform terms\",\n  \"developer terms\",\n  \"api terms\",\n  \"merchant terms\",\n  \"seller terms\",\n  \"buyer terms\",\n  \"subprocessor\",\n  \"sub-processor\",\n  \"list of subprocessors\",\n  \"california privacy notice\",\n  \"eu privacy notice\",\n  \"dsa transparency\",\n  \"digital services act\",\n  \"billing terms\",\n  \"integritetspolicy\",\n  \"dataskyddspolicy\",\n  \"personuppgiftspolicy\",\n  \"sekretesspolicy\",\n  \"integritetsmeddelande\",\n  \"integritetsinformation\",\n  \"dataskyddsmeddelande\",\n  \"behandling av personuppgifter\",\n  \"personuppgiftsbehandling\",\n  \"personuppgiftsbiträdesavtal\",\n  \"användarvillkor\",\n  \"allmänna villkor\",\n  \"medlemsvillkor\",\n  \"kundvillkor\",\n  \"tjänstevillkor\",\n  \"köpvillkor\",\n  \"abonnemangsvillkor\",\n  \"betalningsvillkor\",\n  \"användaravtal\",\n  \"medlemsavtal\",\n  \"kundavtal\",\n  \"uppdaterade villkor\",\n  \"ändrade villkor\",\n  \"nya villkor\",\n  \"villkorsändring\",\n  \"villkorsändringar\",\n  \"ändringar i våra villkor\",\n  \"ändringar i villkoren\",\n  \"ändringar av våra villkor\",\n  \"ändringar av villkoren\",\n  \"uppdatering av villkor\",\n  \"uppdatering av våra villkor\",\n  \"uppdaterade användarvillkor\",\n  \"uppdaterade allmänna villkor\",\n  \"uppdaterad integritetspolicy\",\n  \"ny integritetspolicy\",\n  \"ändringar i vår integritetspolicy\",\n  \"uppdatering av integritetspolicy\",\n  \"uppdaterad dataskyddspolicy\",\n  \"ny dataskyddspolicy\",\n  \"uppdaterad personuppgiftspolicy\",\n  \"uppdaterad sekretesspolicy\",\n  \"uppdaterade policys\",\n  \"uppdaterad policy\",\n  \"ändringar i vår policy\",\n  \"cookiepolicy\",\n  \"kakpolicy\",\n  \"cookie-policy\",\n  \"gdpr-uppdatering\",\n  \"information om gdpr\",\n  \"nya användarvillkor\",\n  \"nya allmänna villkor\",\n  \"justering av villkor\",\n  \"reviderade villkor\",\n  \"reviderad integritetspolicy\",\n  \"rättsligt meddelande\",\n  \"juridiskt meddelande\",\n  \"tvistlösning\",\n  \"skiljeförfarande\",\n  \"underbiträden\",\n  \"underbiträdeslista\"\n] {\n  fileinto \"Policy Updates\";\n  addflag \"\\\\Seen\";\n  stop;\n}\n\n# Rule 2: Paired English match (change verb AND legal noun)\nif allof (\n  header :contains \"Subject\" [\n    \"update\",\n    \"updates\",\n    \"updated\",\n    \"updating\",\n    \"change\",\n    \"changes\",\n    \"changed\",\n    \"changing\",\n    \"amend\",\n    \"amended\",\n    \"amendment\",\n    \"amending\",\n    \"modify\",\n    \"modified\",\n    \"modification\",\n    \"modifications\",\n    \"revise\",\n    \"revised\",\n    \"revision\",\n    \"revisions\",\n    \"we've updated\",\n    \"we have updated\",\n    \"effective as of\",\n    \"notice of changes\",\n    \"review\",\n    \"new\",\n    \"upcoming\",\n    \"important\"\n  ],\n  header :contains \"Subject\" [\n    \"terms\",\n    \"terms of service\",\n    \"terms of use\",\n    \"terms & conditions\",\n    \"terms and conditions\",\n    \"t&cs\",\n    \"t and cs\",\n    \"tos\",\n    \"user agreement\",\n    \"subscriber agreement\",\n    \"customer agreement\",\n    \"account agreement\",\n    \"legal agreement\",\n    \"service terms\",\n    \"master service agreement\",\n    \"msa\",\n    \"acceptable use policy\",\n    \"aup\",\n    \"privacy\",\n    \"privacy policy\",\n    \"privacy notice\",\n    \"privacy statement\",\n    \"cookie policy\",\n    \"data processing\",\n    \"data processing addendum\",\n    \"dpa\",\n    \"eula\",\n    \"license agreement\",\n    \"policy\",\n    \"policies\",\n    \"agreements\",\n    \"legal notice\",\n    \"legal\",\n    \"billing terms\"\n  ]\n) {\n  fileinto \"Policy Updates\";\n  addflag \"\\\\Seen\";\n  stop;\n}\n\n# Rule 3: Paired Swedish match (ändringsord AND juridiskt ord)\nif allof (\n  header :contains \"Subject\" [\n    \"uppdaterar\",\n    \"uppdaterad\",\n    \"uppdaterade\",\n    \"uppdatering\",\n    \"uppdateringar\",\n    \"ändrar\",\n    \"ändrad\",\n    \"ändrade\",\n    \"ändring\",\n    \"ändringar\",\n    \"ny\",\n    \"nya\",\n    \"nytt\",\n    \"reviderad\",\n    \"reviderade\",\n    \"justering\",\n    \"justerade\",\n    \"träder i kraft\",\n    \"börjar gälla\",\n    \"viktig information\"\n  ],\n  header :contains \"Subject\" [\n    \"villkor\",\n    \"användarvillkor\",\n    \"allmänna villkor\",\n    \"medlemsvillkor\",\n    \"kundvillkor\",\n    \"tjänstevillkor\",\n    \"köpvillkor\",\n    \"abonnemangsvillkor\",\n    \"integritetspolicy\",\n    \"dataskyddspolicy\",\n    \"personuppgiftspolicy\",\n    \"sekretesspolicy\",\n    \"personuppgifter\",\n    \"dataskydd\",\n    \"cookiepolicy\",\n    \"kakpolicy\",\n    \"policy\",\n    \"policys\",\n    \"användaravtal\",\n    \"kundavtal\",\n    \"medlemsavtal\"\n  ]\n) {\n  fileinto \"Policy Updates\";\n  addflag \"\\\\Seen\";\n  stop;\n}\n",
+    "generic_trash_sieve": "# mail-policy-filters v1.0.0 (2026-12-30)\n# Target: Generic Sieve (Fastmail / Dovecot / Roundcube / Stalwart)\n# Mode: Move to Trash (auto-deleted after ~30 days)\n#\n# Important: Always check matches for 1-2 weeks before switching to Trash or Discard.\n# Before using archive mode, create the folder/label named: Policy Updates\n\nrequire [\"fileinto\", \"imap4flags\"];\n\n# Safety exclusions: skip important financial, security, tax, or renewal subjects\nif header :contains \"Subject\" [\n  \"password\",\n  \"reset your password\",\n  \"verification code\",\n  \"verify your\",\n  \"one-time\",\n  \"two-factor\",\n  \"2fa\",\n  \"security alert\",\n  \"sign-in attempt\",\n  \"login attempt\",\n  \"suspicious activity\",\n  \"unauthorized\",\n  \"fraud\",\n  \"price increase\",\n  \"new price\",\n  \"price change\",\n  \"subscription price\",\n  \"billing change\",\n  \"fee increase\",\n  \"rate change\",\n  \"invoice\",\n  \"receipt\",\n  \"payment failed\",\n  \"payment declined\",\n  \"overdue\",\n  \"renew\",\n  \"renewal\",\n  \"auto-renew\",\n  \"insurance\",\n  \"tax\",\n  \"mortgage\",\n  \"salary\",\n  \"employment\",\n  \"contract signed\",\n  \"docusign\",\n  \"lösenord\",\n  \"återställ lösenord\",\n  \"verifieringskod\",\n  \"bekräftelsekod\",\n  \"tvåfaktors\",\n  \"säkerhetsvarning\",\n  \"inloggningsförsök\",\n  \"misstänkt aktivitet\",\n  \"obehörig\",\n  \"bedrägeri\",\n  \"prishöjning\",\n  \"prisändring\",\n  \"nytt pris\",\n  \"avgiftshöjning\",\n  \"ny avgift\",\n  \"faktura\",\n  \"kvitto\",\n  \"betalning misslyckades\",\n  \"förfallen\",\n  \"förnyelse\",\n  \"förnya\",\n  \"försäkring\",\n  \"skatt\",\n  \"skatteverket\",\n  \"deklaration\",\n  \"bolån\",\n  \"ränta\",\n  \"lön\",\n  \"anställning\",\n  \"avtal signerat\",\n  \"bankid\"\n] {\n  stop;\n}\n\n# Rule 1: High-signal exact phrases (English + Swedish)\nif header :contains \"Subject\" [\n  \"terms of service\",\n  \"terms of use\",\n  \"terms and conditions\",\n  \"terms & conditions\",\n  \"t&cs\",\n  \"t and cs\",\n  \"tos update\",\n  \"privacy policy\",\n  \"privacy notice\",\n  \"privacy statement\",\n  \"privacy update\",\n  \"privacy updates\",\n  \"user agreement\",\n  \"subscriber agreement\",\n  \"customer agreement\",\n  \"account agreement\",\n  \"legal agreement\",\n  \"legal terms\",\n  \"legal notice\",\n  \"service terms\",\n  \"master service agreement\",\n  \"master services agreement\",\n  \"acceptable use policy\",\n  \"end user license agreement\",\n  \"license agreement\",\n  \"data processing addendum\",\n  \"data processing agreement\",\n  \"data processing\",\n  \"cookie policy\",\n  \"cookie notice\",\n  \"updated our terms\",\n  \"updated our privacy\",\n  \"updated our policy\",\n  \"updated our policies\",\n  \"we've updated our terms\",\n  \"we've updated our privacy\",\n  \"we have updated our terms\",\n  \"we have updated our privacy\",\n  \"updates to our terms\",\n  \"updates to our privacy\",\n  \"updates to our policy\",\n  \"updates to our policies\",\n  \"changes to our terms\",\n  \"changes to our privacy\",\n  \"changes to our policy\",\n  \"changes to our policies\",\n  \"changes to the terms\",\n  \"changes to the privacy\",\n  \"policy update\",\n  \"policy updates\",\n  \"terms update\",\n  \"terms updates\",\n  \"notice of changes\",\n  \"upcoming changes to our terms\",\n  \"upcoming changes to our privacy\",\n  \"upcoming changes to our policy\",\n  \"gdpr update\",\n  \"ccpa notice\",\n  \"arbitration\",\n  \"arbitration agreement\",\n  \"dispute resolution\",\n  \"binding arbitration\",\n  \"community guidelines update\",\n  \"platform terms\",\n  \"developer terms\",\n  \"api terms\",\n  \"merchant terms\",\n  \"seller terms\",\n  \"buyer terms\",\n  \"subprocessor\",\n  \"sub-processor\",\n  \"list of subprocessors\",\n  \"california privacy notice\",\n  \"eu privacy notice\",\n  \"dsa transparency\",\n  \"digital services act\",\n  \"billing terms\",\n  \"integritetspolicy\",\n  \"dataskyddspolicy\",\n  \"personuppgiftspolicy\",\n  \"sekretesspolicy\",\n  \"integritetsmeddelande\",\n  \"integritetsinformation\",\n  \"dataskyddsmeddelande\",\n  \"behandling av personuppgifter\",\n  \"personuppgiftsbehandling\",\n  \"personuppgiftsbiträdesavtal\",\n  \"användarvillkor\",\n  \"allmänna villkor\",\n  \"medlemsvillkor\",\n  \"kundvillkor\",\n  \"tjänstevillkor\",\n  \"köpvillkor\",\n  \"abonnemangsvillkor\",\n  \"betalningsvillkor\",\n  \"användaravtal\",\n  \"medlemsavtal\",\n  \"kundavtal\",\n  \"uppdaterade villkor\",\n  \"ändrade villkor\",\n  \"nya villkor\",\n  \"villkorsändring\",\n  \"villkorsändringar\",\n  \"ändringar i våra villkor\",\n  \"ändringar i villkoren\",\n  \"ändringar av våra villkor\",\n  \"ändringar av villkoren\",\n  \"uppdatering av villkor\",\n  \"uppdatering av våra villkor\",\n  \"uppdaterade användarvillkor\",\n  \"uppdaterade allmänna villkor\",\n  \"uppdaterad integritetspolicy\",\n  \"ny integritetspolicy\",\n  \"ändringar i vår integritetspolicy\",\n  \"uppdatering av integritetspolicy\",\n  \"uppdaterad dataskyddspolicy\",\n  \"ny dataskyddspolicy\",\n  \"uppdaterad personuppgiftspolicy\",\n  \"uppdaterad sekretesspolicy\",\n  \"uppdaterade policys\",\n  \"uppdaterad policy\",\n  \"ändringar i vår policy\",\n  \"cookiepolicy\",\n  \"kakpolicy\",\n  \"cookie-policy\",\n  \"gdpr-uppdatering\",\n  \"information om gdpr\",\n  \"nya användarvillkor\",\n  \"nya allmänna villkor\",\n  \"justering av villkor\",\n  \"reviderade villkor\",\n  \"reviderad integritetspolicy\",\n  \"rättsligt meddelande\",\n  \"juridiskt meddelande\",\n  \"tvistlösning\",\n  \"skiljeförfarande\",\n  \"underbiträden\",\n  \"underbiträdeslista\"\n] {\n  fileinto \"Trash\";\n  stop;\n}\n\n# Rule 2: Paired English match (change verb AND legal noun)\nif allof (\n  header :contains \"Subject\" [\n    \"update\",\n    \"updates\",\n    \"updated\",\n    \"updating\",\n    \"change\",\n    \"changes\",\n    \"changed\",\n    \"changing\",\n    \"amend\",\n    \"amended\",\n    \"amendment\",\n    \"amending\",\n    \"modify\",\n    \"modified\",\n    \"modification\",\n    \"modifications\",\n    \"revise\",\n    \"revised\",\n    \"revision\",\n    \"revisions\",\n    \"we've updated\",\n    \"we have updated\",\n    \"effective as of\",\n    \"notice of changes\",\n    \"review\",\n    \"new\",\n    \"upcoming\",\n    \"important\"\n  ],\n  header :contains \"Subject\" [\n    \"terms\",\n    \"terms of service\",\n    \"terms of use\",\n    \"terms & conditions\",\n    \"terms and conditions\",\n    \"t&cs\",\n    \"t and cs\",\n    \"tos\",\n    \"user agreement\",\n    \"subscriber agreement\",\n    \"customer agreement\",\n    \"account agreement\",\n    \"legal agreement\",\n    \"service terms\",\n    \"master service agreement\",\n    \"msa\",\n    \"acceptable use policy\",\n    \"aup\",\n    \"privacy\",\n    \"privacy policy\",\n    \"privacy notice\",\n    \"privacy statement\",\n    \"cookie policy\",\n    \"data processing\",\n    \"data processing addendum\",\n    \"dpa\",\n    \"eula\",\n    \"license agreement\",\n    \"policy\",\n    \"policies\",\n    \"agreements\",\n    \"legal notice\",\n    \"legal\",\n    \"billing terms\"\n  ]\n) {\n  fileinto \"Trash\";\n  stop;\n}\n\n# Rule 3: Paired Swedish match (ändringsord AND juridiskt ord)\nif allof (\n  header :contains \"Subject\" [\n    \"uppdaterar\",\n    \"uppdaterad\",\n    \"uppdaterade\",\n    \"uppdatering\",\n    \"uppdateringar\",\n    \"ändrar\",\n    \"ändrad\",\n    \"ändrade\",\n    \"ändring\",\n    \"ändringar\",\n    \"ny\",\n    \"nya\",\n    \"nytt\",\n    \"reviderad\",\n    \"reviderade\",\n    \"justering\",\n    \"justerade\",\n    \"träder i kraft\",\n    \"börjar gälla\",\n    \"viktig information\"\n  ],\n  header :contains \"Subject\" [\n    \"villkor\",\n    \"användarvillkor\",\n    \"allmänna villkor\",\n    \"medlemsvillkor\",\n    \"kundvillkor\",\n    \"tjänstevillkor\",\n    \"köpvillkor\",\n    \"abonnemangsvillkor\",\n    \"integritetspolicy\",\n    \"dataskyddspolicy\",\n    \"personuppgiftspolicy\",\n    \"sekretesspolicy\",\n    \"personuppgifter\",\n    \"dataskydd\",\n    \"cookiepolicy\",\n    \"kakpolicy\",\n    \"policy\",\n    \"policys\",\n    \"användaravtal\",\n    \"kundavtal\",\n    \"medlemsavtal\"\n  ]\n) {\n  fileinto \"Trash\";\n  stop;\n}\n"
+  }
+}

@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+	<title>Mail Policy Filters</title>
+	<id>tag:mail.google.com,2008:filters:mail-policy-filters</id>
+	<updated>2026-12-30T19:10:34Z</updated>
+	<entry>
+		<category term='filter'></category>
+		<title>Policy Updates — EN Exact (1/3)</title>
+		<id>tag:mail.google.com,2008:filter:mpf-archive-1</id>
+		<updated>2026-12-30T19:10:34Z</updated>
+		<content></content>
+		<apps:property name='subject' value='{&quot;terms of service&quot; &quot;terms of use&quot; &quot;terms and conditions&quot; &quot;terms &amp; conditions&quot; &quot;t&amp;cs&quot; &quot;t and cs&quot; &quot;tos update&quot; &quot;privacy policy&quot; &quot;privacy notice&quot; &quot;privacy statement&quot; &quot;privacy update&quot; &quot;privacy updates&quot; &quot;user agreement&quot; &quot;subscriber agreement&quot; &quot;customer agreement&quot; &quot;account agreement&quot; &quot;legal agreement&quot; &quot;legal terms&quot; &quot;legal notice&quot; &quot;service terms&quot; &quot;master service agreement&quot; &quot;master services agreement&quot; &quot;acceptable use policy&quot; &quot;end user license agreement&quot; &quot;license agreement&quot; &quot;data processing addendum&quot; &quot;data processing agreement&quot; &quot;data processing&quot; &quot;cookie policy&quot; &quot;cookie notice&quot;}'/>
+		<apps:property name='from' value='-notifications@github.com'/>
+		<apps:property name='label' value='Policy Updates'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldMarkAsRead' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Policy Updates — EN Exact (2/3)</title>
+		<id>tag:mail.google.com,2008:filter:mpf-archive-2</id>
+		<updated>2026-12-30T19:10:34Z</updated>
+		<content></content>
+		<apps:property name='subject' value='{&quot;updated our terms&quot; &quot;updated our privacy&quot; &quot;updated our policy&quot; &quot;updated our policies&quot; &quot;we&#x27;ve updated our terms&quot; &quot;we&#x27;ve updated our privacy&quot; &quot;we have updated our terms&quot; &quot;we have updated our privacy&quot; &quot;updates to our terms&quot; &quot;updates to our privacy&quot; &quot;updates to our policy&quot; &quot;updates to our policies&quot; &quot;changes to our terms&quot; &quot;changes to our privacy&quot; &quot;changes to our policy&quot; &quot;changes to our policies&quot; &quot;changes to the terms&quot; &quot;changes to the privacy&quot; &quot;policy update&quot; &quot;policy updates&quot; &quot;terms update&quot; &quot;terms updates&quot; &quot;notice of changes&quot; &quot;upcoming changes to our terms&quot;}'/>
+		<apps:property name='from' value='-notifications@github.com'/>
+		<apps:property name='label' value='Policy Updates'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldMarkAsRead' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Policy Updates — EN Exact (3/3)</title>
+		<id>tag:mail.google.com,2008:filter:mpf-archive-3</id>
+		<updated>2026-12-30T19:10:34Z</updated>
+		<content></content>
+		<apps:property name='subject' value='{&quot;upcoming changes to our privacy&quot; &quot;upcoming changes to our policy&quot; &quot;gdpr update&quot; &quot;ccpa notice&quot; &quot;arbitration&quot; &quot;arbitration agreement&quot; &quot;dispute resolution&quot; &quot;binding arbitration&quot; &quot;community guidelines update&quot; &quot;platform terms&quot; &quot;developer terms&quot; &quot;api terms&quot; &quot;merchant terms&quot; &quot;seller terms&quot; &quot;buyer terms&quot; &quot;subprocessor&quot; &quot;sub-processor&quot; &quot;list of subprocessors&quot; &quot;california privacy notice&quot; &quot;eu privacy notice&quot; &quot;dsa transparency&quot; &quot;digital services act&quot; &quot;billing terms&quot;}'/>
+		<apps:property name='from' value='-notifications@github.com'/>
+		<apps:property name='label' value='Policy Updates'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldMarkAsRead' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Policy Updates — SV Exact (1/3)</title>
+		<id>tag:mail.google.com,2008:filter:mpf-archive-4</id>
+		<updated>2026-12-30T19:10:34Z</updated>
+		<content></content>
+		<apps:property name='subject' value='{&quot;integritetspolicy&quot; &quot;dataskyddspolicy&quot; &quot;personuppgiftspolicy&quot; &quot;sekretesspolicy&quot; &quot;integritetsmeddelande&quot; &quot;integritetsinformation&quot; &quot;dataskyddsmeddelande&quot; &quot;behandling av personuppgifter&quot; &quot;personuppgiftsbehandling&quot; &quot;personuppgiftsbiträdesavtal&quot; &quot;användarvillkor&quot; &quot;allmänna villkor&quot; &quot;medlemsvillkor&quot; &quot;kundvillkor&quot; &quot;tjänstevillkor&quot; &quot;köpvillkor&quot; &quot;abonnemangsvillkor&quot; &quot;betalningsvillkor&quot; &quot;användaravtal&quot; &quot;medlemsavtal&quot; &quot;kundavtal&quot; &quot;uppdaterade villkor&quot; &quot;ändrade villkor&quot; &quot;nya villkor&quot; &quot;villkorsändring&quot; &quot;villkorsändringar&quot; &quot;ändringar i våra villkor&quot; &quot;ändringar i villkoren&quot;}'/>
+		<apps:property name='from' value='-notifications@github.com'/>
+		<apps:property name='label' value='Policy Updates'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldMarkAsRead' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Policy Updates — SV Exact (2/3)</title>
+		<id>tag:mail.google.com,2008:filter:mpf-archive-5</id>
+		<updated>2026-12-30T19:10:34Z</updated>
+		<content></content>
+		<apps:property name='subject' value='{&quot;ändringar av våra villkor&quot; &quot;ändringar av villkoren&quot; &quot;uppdatering av villkor&quot; &quot;uppdatering av våra villkor&quot; &quot;uppdaterade användarvillkor&quot; &quot;uppdaterade allmänna villkor&quot; &quot;uppdaterad integritetspolicy&quot; &quot;ny integritetspolicy&quot; &quot;ändringar i vår integritetspolicy&quot; &quot;uppdatering av integritetspolicy&quot; &quot;uppdaterad dataskyddspolicy&quot; &quot;ny dataskyddspolicy&quot; &quot;uppdaterad personuppgiftspolicy&quot; &quot;uppdaterad sekretesspolicy&quot; &quot;uppdaterade policys&quot; &quot;uppdaterad policy&quot; &quot;ändringar i vår policy&quot; &quot;cookiepolicy&quot; &quot;kakpolicy&quot; &quot;cookie-policy&quot; &quot;gdpr-uppdatering&quot; &quot;information om gdpr&quot;}'/>
+		<apps:property name='from' value='-notifications@github.com'/>
+		<apps:property name='label' value='Policy Updates'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldMarkAsRead' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Policy Updates — SV Exact (3/3)</title>
+		<id>tag:mail.google.com,2008:filter:mpf-archive-6</id>
+		<updated>2026-12-30T19:10:34Z</updated>
+		<content></content>
+		<apps:property name='subject' value='{&quot;nya användarvillkor&quot; &quot;nya allmänna villkor&quot; &quot;justering av villkor&quot; &quot;reviderade villkor&quot; &quot;reviderad integritetspolicy&quot; &quot;rättsligt meddelande&quot; &quot;juridiskt meddelande&quot; &quot;tvistlösning&quot; &quot;skiljeförfarande&quot; &quot;underbiträden&quot; &quot;underbiträdeslista&quot;}'/>
+		<apps:property name='from' value='-notifications@github.com'/>
+		<apps:property name='label' value='Policy Updates'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldMarkAsRead' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Policy Updates — EN Paired (1/3)</title>
+		<id>tag:mail.google.com,2008:filter:mpf-archive-7</id>
+		<updated>2026-12-30T19:10:34Z</updated>
+		<content></content>
+		<apps:property name='subject' value='{&quot;update&quot; &quot;updates&quot; &quot;updated&quot; &quot;updating&quot; &quot;change&quot; &quot;changes&quot; &quot;changed&quot; &quot;changing&quot; &quot;amend&quot; &quot;amended&quot; &quot;amendment&quot; &quot;amending&quot; &quot;modify&quot; &quot;modified&quot; &quot;modification&quot; &quot;modifications&quot; &quot;revise&quot; &quot;revised&quot; &quot;revision&quot; &quot;revisions&quot; &quot;we&#x27;ve updated&quot; &quot;we have updated&quot; &quot;effective as of&quot; &quot;notice of changes&quot; &quot;review&quot; &quot;new&quot; &quot;upcoming&quot; &quot;important&quot;} {&quot;terms&quot; &quot;terms of service&quot; &quot;terms of use&quot; &quot;terms &amp; conditions&quot; &quot;terms and conditions&quot; &quot;t&amp;cs&quot; &quot;t and cs&quot; &quot;tos&quot; &quot;user agreement&quot; &quot;subscriber agreement&quot; &quot;customer agreement&quot; &quot;account agreement&quot; &quot;legal agreement&quot; &quot;service terms&quot; &quot;master service agreement&quot;}'/>
+		<apps:property name='from' value='-notifications@github.com'/>
+		<apps:property name='label' value='Policy Updates'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldMarkAsRead' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Policy Updates — EN Paired (2/3)</title>
+		<id>tag:mail.google.com,2008:filter:mpf-archive-8</id>
+		<updated>2026-12-30T19:10:34Z</updated>
+		<content></content>
+		<apps:property name='subject' value='{&quot;update&quot; &quot;updates&quot; &quot;updated&quot; &quot;updating&quot; &quot;change&quot; &quot;changes&quot; &quot;changed&quot; &quot;changing&quot; &quot;amend&quot; &quot;amended&quot; &quot;amendment&quot; &quot;amending&quot; &quot;modify&quot; &quot;modified&quot; &quot;modification&quot; &quot;modifications&quot; &quot;revise&quot; &quot;revised&quot; &quot;revision&quot; &quot;revisions&quot; &quot;we&#x27;ve updated&quot; &quot;we have updated&quot; &quot;effective as of&quot; &quot;notice of changes&quot; &quot;review&quot; &quot;new&quot; &quot;upcoming&quot; &quot;important&quot;} {&quot;msa&quot; &quot;acceptable use policy&quot; &quot;aup&quot; &quot;privacy&quot; &quot;privacy policy&quot; &quot;privacy notice&quot; &quot;privacy statement&quot; &quot;cookie policy&quot; &quot;data processing&quot; &quot;data processing addendum&quot; &quot;dpa&quot; &quot;eula&quot; &quot;license agreement&quot; &quot;policy&quot; &quot;policies&quot; &quot;agreements&quot; &quot;legal notice&quot; &quot;legal&quot;}'/>
+		<apps:property name='from' value='-notifications@github.com'/>
+		<apps:property name='label' value='Policy Updates'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldMarkAsRead' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Policy Updates — EN Paired (3/3)</title>
+		<id>tag:mail.google.com,2008:filter:mpf-archive-9</id>
+		<updated>2026-12-30T19:10:34Z</updated>
+		<content></content>
+		<apps:property name='subject' value='{&quot;update&quot; &quot;updates&quot; &quot;updated&quot; &quot;updating&quot; &quot;change&quot; &quot;changes&quot; &quot;changed&quot; &quot;changing&quot; &quot;amend&quot; &quot;amended&quot; &quot;amendment&quot; &quot;amending&quot; &quot;modify&quot; &quot;modified&quot; &quot;modification&quot; &quot;modifications&quot; &quot;revise&quot; &quot;revised&quot; &quot;revision&quot; &quot;revisions&quot; &quot;we&#x27;ve updated&quot; &quot;we have updated&quot; &quot;effective as of&quot; &quot;notice of changes&quot; &quot;review&quot; &quot;new&quot; &quot;upcoming&quot; &quot;important&quot;} {&quot;billing terms&quot;}'/>
+		<apps:property name='from' value='-notifications@github.com'/>
+		<apps:property name='label' value='Policy Updates'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldMarkAsRead' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Policy Updates — SV Paired</title>
+		<id>tag:mail.google.com,2008:filter:mpf-archive-10</id>
+		<updated>2026-12-30T19:10:34Z</updated>
+		<content></content>
+		<apps:property name='subject' value='{&quot;uppdaterar&quot; &quot;uppdaterad&quot; &quot;uppdaterade&quot; &quot;uppdatering&quot; &quot;uppdateringar&quot; &quot;ändrar&quot; &quot;ändrad&quot; &quot;ändrade&quot; &quot;ändring&quot; &quot;ändringar&quot; &quot;ny&quot; &quot;nya&quot; &quot;nytt&quot; &quot;reviderad&quot; &quot;reviderade&quot; &quot;justering&quot; &quot;justerade&quot; &quot;träder i kraft&quot; &quot;börjar gälla&quot; &quot;viktig information&quot;} {&quot;villkor&quot; &quot;användarvillkor&quot; &quot;allmänna villkor&quot; &quot;medlemsvillkor&quot; &quot;kundvillkor&quot; &quot;tjänstevillkor&quot; &quot;köpvillkor&quot; &quot;abonnemangsvillkor&quot; &quot;integritetspolicy&quot; &quot;dataskyddspolicy&quot; &quot;personuppgiftspolicy&quot; &quot;sekretesspolicy&quot; &quot;personuppgifter&quot; &quot;dataskydd&quot; &quot;cookiepolicy&quot; &quot;kakpolicy&quot; &quot;policy&quot; &quot;policys&quot; &quot;användaravtal&quot; &quot;kundavtal&quot; &quot;medlemsavtal&quot;}'/>
+		<apps:property name='from' value='-notifications@github.com'/>
+		<apps:property name='label' value='Policy Updates'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldMarkAsRead' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+	</entry>
+</feed>

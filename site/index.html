@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mail-policy-filters — English &amp; Swedish ToS / Policy Email Filters</title>
+  <meta name="description" content="Single-source-of-truth English & Swedish email filters for Gmail, Outlook, Proton Mail, and Sieve — plus a practical guide to bulk unsubscribing.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">✉</span>
+        <div>
+          <strong>mail-policy-filters</strong>
+          <span class="muted small" id="version-meta">Loading…</span>
+        </div>
+      </div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#filters">Filters</a>
+        <a href="#keywords">Keywords</a>
+        <a href="#unsubscribe">Unsubscribing</a>
+        <a href="https://github.com/OptiLabResearch/mail-policy-filters" target="_blank" rel="noreferrer">GitHub</a>
+        <button id="theme-toggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">English + Swedish · Gmail · Outlook · Proton Mail · Sieve</p>
+      <h1>Silence Terms of Service &amp; Privacy Policy emails — safely.</h1>
+      <p class="lead">
+        Copy or download ready-to-import server-side filters built from a single curated keyword dictionary,
+        with built-in safety exclusions for security alerts, invoices, renewals, tax notices, and price increases.
+      </p>
+      <div class="callout">
+        <strong>Start safe:</strong> Use <strong>Archive</strong> (<code>Policy Updates</code> label + mark as read)
+        for 1–2 weeks before switching to <strong>Trash</strong>. Never start with permanent discard.
+      </div>
+      <div class="stats" id="stats-grid"></div>
+    </section>
+
+    <section id="filters" class="card">
+      <div class="section-head">
+        <div>
+          <h2>Ready-to-Use Filters</h2>
+          <p class="muted">Pick your email provider and action mode to copy or download.</p>
+        </div>
+        <div class="segmented" role="group" aria-label="Filter action mode">
+          <button class="seg-btn active" data-mode="archive" type="button">Archive (Safe)</button>
+          <button class="seg-btn" data-mode="trash" type="button">Trash</button>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Email providers">
+        <button class="tab active" data-provider="gmail" role="tab" type="button">Gmail</button>
+        <button class="tab" data-provider="proton" role="tab" type="button">Proton Mail</button>
+        <button class="tab" data-provider="outlook" role="tab" type="button">Outlook</button>
+        <button class="tab" data-provider="sieve" role="tab" type="button">Generic Sieve</button>
+      </div>
+
+      <div id="provider-panel" class="provider-panel"></div>
+    </section>
+
+    <section id="keywords" class="card">
+      <div class="section-head">
+        <div>
+          <h2>Keyword &amp; Exclusion Dictionary</h2>
+          <p class="muted">Search every English and Swedish phrase, paired rule, and safety exclusion.</p>
+        </div>
+        <input id="keyword-search" class="search-input" type="search" placeholder="Search phrases (e.g. integritet, cookie, invoice)…" aria-label="Search keywords">
+      </div>
+      <div class="tabs" role="tablist" aria-label="Keyword categories">
+        <button class="kw-tab active" data-kw="exact_en" type="button">EN Exact</button>
+        <button class="kw-tab" data-kw="exact_sv" type="button">SV Exact</button>
+        <button class="kw-tab" data-kw="paired" type="button">Paired Rules</button>
+        <button class="kw-tab" data-kw="exclusions" type="button">Safety Exclusions</button>
+      </div>
+      <div id="keyword-panel"></div>
+    </section>
+
+    <section id="unsubscribe" class="card">
+      <h2>Bulk Unsubscribing (ChatGPT &amp; Gemini Summary)</h2>
+      <p class="muted">
+        You don't need a Chrome extension or paid app to start. Use each provider's native subscription manager first — free, private, zero third-party mailbox access.
+      </p>
+      <div class="grid-3">
+        <div class="mini-card">
+          <h3>Gmail</h3>
+          <p>Sidebar → <strong>More → Manage subscriptions</strong>. Ranked by frequency with one-click unsubscribe.</p>
+          <a href="https://support.google.com/mail/answer/15621070" target="_blank" rel="noreferrer">Google Docs →</a>
+        </div>
+        <div class="mini-card">
+          <h3>Outlook</h3>
+          <p><strong>Settings (gear) → Mail → Subscriptions</strong>. One-click opt-out across Outlook.com &amp; New Outlook.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Proton Mail</h3>
+          <p>Sidebar → <strong>Views → Newsletters</strong>. Unsubscribe and optionally trash past &amp; future messages.</p>
+          <a href="https://proton.me/support/mail-newsletters-view" target="_blank" rel="noreferrer">Proton Docs →</a>
+        </div>
+      </div>
+      <div class="unsub-footer">
+        <p class="muted small">
+          <strong>Privacy tip:</strong> Skip free tools that monetize inbox data (e.g. Unroll.Me, Cleanfox).
+          If you need bulk processing beyond built-in managers, look at local-first <strong>Paperweight</strong>,
+          <strong>Clean Email</strong> (+ MCP, no Proton), or self-hosted <strong>n8n / Python</strong> using RFC 8058 headers.
+          Never let an AI blindly click arbitrary unsubscribe links in suspicious mail — mark as spam instead.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href="https://github.com/OptiLabResearch/mail-policy-filters/blob/main/docs/UNSUBSCRIBING.md" target="_blank" rel="noreferrer">Full Unsubscribing Guide</a>
+          <a class="btn btn-secondary" href="https://github.com/OptiLabResearch/mail-policy-filters/blob/main/docs/PROVIDERS.md" target="_blank" rel="noreferrer">Full Provider Guide</a>
+          <a class="btn btn-secondary" href="https://github.com/OptiLabResearch/mail-policy-filters/blob/main/docs/SOURCES.md" target="_blank" rel="noreferrer">Sources &amp; Attribution</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container muted small">
+    <span>MIT Licensed · Generated from <code>keywords/policy-keywords.json</code></span>
+    <span id="toast" class="toast" role="status" aria-live="polite"></span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
