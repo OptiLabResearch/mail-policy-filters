@@ -20,7 +20,6 @@ from __future__ import annotations
 
 import html
 import json
-from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -213,7 +212,8 @@ def build_gmail_entries(data: dict) -> list[dict[str, str]]:
 
 
 def build_gmail_xml(data: dict, mode: str, label: str = DEFAULT_LABEL) -> str:
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    updated = data["updated"]
+    now = updated if "T" in updated else f"{updated}T00:00:00Z"
     entries = build_gmail_entries(data)
     exclude_example = " ".join(f"-{s}" for s in data["exclusions"]["sender_exclude_examples"][:1])
 
